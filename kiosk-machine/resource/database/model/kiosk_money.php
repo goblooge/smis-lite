@@ -1,0 +1,20 @@
+<?php 
+$dbcreator=new DBCreator($wpdb,"kiosk_money");
+$dbcreator->addColumn("money","double",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_ZERO,false,DBCreator::$ON_UPDATE_NONE,"money value");
+$dbcreator->addColumn("currency","varchar(16)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_EMPTY,false,DBCreator::$ON_UPDATE_NONE,"money currency");
+$dbcreator->addColumn("code","varchar(128)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_EMPTY,false,DBCreator::$ON_UPDATE_NONE,"code used");
+$dbcreator->addColumn("gen_datetime","varchar(32)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_EMPTY,false,DBCreator::$ON_UPDATE_NONE,"date time generate by machine");
+$dbcreator->addColumn("gen_hash","varchar(32)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_EMPTY,false,DBCreator::$ON_UPDATE_NONE,"generate hash to prevent re-send");
+$dbcreator->addColumn("second_delay","int(11)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_ZERO,false,DBCreator::$ON_UPDATE_NONE,"maximum second delay");
+$dbcreator->addColumn("machine","varchar(32)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_EMPTY,false,DBCreator::$ON_UPDATE_NONE,"machine put money");
+$dbcreator->addColumn("dtime","datetime",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_NO_DATETIME,false,DBCreator::$ON_UPDATE_NONE,"date and time create");
+$dbcreator->addColumn("status","tinyint(1)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_ZERO,false,DBCreator::$ON_UPDATE_NONE,"0 not yet taken, 1 aready taken");
+$dbcreator->addColumn("tax_bind","varchar(32)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_ZERO,false,DBCreator::$ON_UPDATE_NONE,"which tax that used to pay this bill");
+$dbcreator->addColumn("id_access_log","int(11)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_ZERO,false,DBCreator::$ON_UPDATE_NONE,"which tax that used to pay this bill");
+$dbcreator->addColumn("menu","varchar(64)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_EMPTY,false,DBCreator::$ON_UPDATE_NONE,"which tax that used to pay this bill");
+$dbcreator->addColumn("guid","varchar(40)",DBCreator::$SIGN_NONE,false,DBCreator::$DEFAULT_NONE,false,DBCreator::$ON_UPDATE_NONE,"Log Status");
+$dbcreator->addIndexKey("idx_kiosk_money_hash",array("gen_hash"));
+$dbcreator->addIndexKey("idx_kiosk_money_guid",array("guid"));
+$dbcreator->addIndexKey("idx_kiosk_money_machine_dtime",array("machine","dtime"));
+$dbcreator->addIndexKey("idx_kiosk_money_machine_status_dtime",array("machine","status","dtime"));
+$dbcreator->initialize();

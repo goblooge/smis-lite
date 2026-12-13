@@ -1,0 +1,36 @@
+<br>
+{{#mod-list}}
+<div class='one-grup one-step hide' id="step-group-{{mod-id}}" >
+    <br>
+    <h3 class='clear'>{{mod-name}}</h3>
+    <select style=""    empty='' type='select'  dv="" onchange=""  class=' item-modifier hide' id='group_{{mod-id}}' name=''>
+        {{#mod-detail-list}}
+        <option  data-price='{{mod-detail-price}}'  data-group_id='{{mod-id-parent}}'  data-id='{{mod-detail-id}}'  data-name='{{mod-detail-name}}'  data-type='value' data-if="0" data-selected='' data-number='0'  value='{{mod-detail-id}}' > {{mod-detail-name}}</option>
+        {{mod-detail-list#}}
+        <option  data-type='value' data-if="1" data-selected='' data-number='5' selected='selected' value='' > </option>
+    </select>
+    
+    <div class="purpose-checkbox-wrapper" >
+        {{#mod-detail-list}}
+        <div class="check-container">
+            <div class="checkbox-square checkbox radio-group_{{mod-id-parent}} purpose-checkbox-input  " data-target="#group_{{mod-id-parent}}" onclick="checkedgrupclick(this,0,0 )" data-value="{{mod-detail-id}}" >
+                <input type="checkbox">
+                <label class="square"></label>
+                <div class="label-name tcenter">{{mod-detail-name}}</div>
+                <div class="label-desc tcenter">{{mod-detail-price-tag}}</div>
+            </div>
+        </div>
+        {{mod-detail-list#}}        
+    </div>
+
+    <div class='button-component'>
+        <div onClick='frontpage.prev_modifier()' class='menuman-white menuman-big  menuman-round' >
+            <a href='#'  >Previous</a>
+        </div>
+        <div onClick='frontpage.next_modifier()' class='menuman-blue menuman-big menuman-round' >
+            <a href='#'  >Next</a>
+        </div>
+    </div>
+</div>
+{{mod-list#}}
+<br>

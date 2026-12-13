@@ -1,0 +1,99 @@
+.minified .check-container{
+  height: 70px !important;
+  margin-left: 1% !important;
+  margin-bottom: 10px !important;
+  min-width: 252px !important;
+  max-width: 252px !important;
+}
+	
+.purpose-checkbox-wrapper.minified .checkbox-square{
+    padding-top:0px !important;
+    padding-bottom: 20px !important;
+}
+
+.minified .checkbox-square .label-name{
+  font-size: 16px !important;
+  padding-left: 40px !important;
+  margin-top: -15px !important;
+  margin-bottom: 4px;
+  clear: right !important;
+  text-align: center!important;
+  line-height: unset !important;
+  height: unset !important;
+  padding-left: 0px !important;
+  margin-left: 45px;
+}
+
+.minified .checkbox-square .label-desc{
+  width: 150px !important;
+  margin-left: -68px !important;
+  margin-top: 15px !important;
+  /* display: none; */
+}
+
+.minified .checkbox label.square{
+  min-height: 0px !important;
+  min-height: 0px !important;
+  left: 0 !important;
+  top: 8px !important;
+  height: 10px !important;
+  width: 10px !important;
+}
+
+
+.maximize  .check-container{
+  min-width: 298px !important;
+  max-width: 298px !important;
+  height: 60px !important;
+}
+
+.maximize  .check-container .checkbox-square label{
+  top:-1px !important;
+
+}
+
+.maximize  .check-container .checkbox-square div.label-name{
+  margin-top: -25px !important;
+}
+
+.maximize .checkbox-square .label-name{
+  font-size:17px !important;
+}
+
+.minified.nine .checkbox-square .label-name {
+  margin-bottom: 0px !important;
+  height: 95px !important;
+  font-size: 23px !important;
+  line-height: 27px !important;
+}
+
+.minified.nine .check-container{
+  height: 140px !important;
+}
+
+.scrollied{
+  max-height: 550px;
+  overflow-y: scroll;
+  padding-right: 10px;
+}
+
+.scrollied::-webkit-scrollbar{
+  display: block;
+  background-color: #b65c5c !important;
+  width: 56px;
+}
+.scrollied::-webkit-scrollbar-thumb {
+  background: #fe5c3d  !important;
+}
+
+.scrollied::-webkit-scrollbar:vertical{ background-color: #FFF !important;    }
+.scrollied::-webkit-scrollbar:horizontal{ background-color: #FFF !important;   }
+
+.maximize.scrollied .check-container{
+  min-width: 288px !important;
+  max-width: 288px !important;
+  height: 60px !important;
+}
+
+
+

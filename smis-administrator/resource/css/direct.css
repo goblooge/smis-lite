@@ -1,0 +1,88 @@
+#direct_add_form{
+    width:min(920px, 96vw);
+    margin-left:calc((100vw - min(920px, 96vw)) / 2);
+}
+#direct_add_form .modal-body{
+    max-height:70vh;
+    overflow:auto;
+}
+#direct_add_form .modal-body-form .smis_form > div{
+    float:none;
+    display:flex;
+    align-items:flex-start;
+    gap:14px;
+    width:100%;
+    padding-left:0;
+    margin-bottom:12px;
+    box-sizing:border-box;
+}
+#direct_add_form .modal-body-form .smis_form > div > label{
+    flex:0 0 210px;
+    width:auto;
+    height:auto;
+    margin:8px 0 0 0;
+    line-height:1.4;
+}
+#direct_add_form .modal-body-form .smis_form > div > input[type='text'],
+#direct_add_form .modal-body-form .smis_form > div > input[type='password'],
+#direct_add_form .modal-body-form .smis_form > div > select,
+#direct_add_form .modal-body-form .smis_form > div > textarea,
+#direct_add_form .modal-body-form .smis_form > div > .select2-container,
+#direct_add_form .modal-body-form .smis_form > div > .input-group,
+#direct_add_form .modal-body-form .smis_form > div > .smis-one-option-input,
+#direct_add_form .modal-body-form .smis_form > div > .smis-two-option-input{
+    flex:1 1 auto;
+    width:auto !important;
+    max-width:none !important;
+    min-width:0;
+}
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_textarea{
+    align-items:flex-start;
+}
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_textarea textarea{
+    min-height:110px;
+}
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_checkbox,
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_hidden{
+    align-items:center;
+}
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_checkbox > label{
+    margin-top:0;
+}
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_checkbox input[type='checkbox']{
+    margin-top:6px;
+}
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_label{
+    display:block;
+    margin-top:18px;
+}
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_label > label{
+    display:none;
+}
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_label .smis-label,
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_label .label,
+#direct_add_form .modal-body-form .smis_form > div.fcontainer_label > *{
+    width:100%;
+    max-width:none !important;
+}
+@media (max-width: 820px){
+    #direct_add_form{
+        width:96vw;
+        margin-left:2vw;
+    }
+    #direct_add_form .modal-body-form .smis_form > div{
+        display:block;
+    }
+    #direct_add_form .modal-body-form .smis_form > div > label{
+        display:block;
+        margin:0 0 8px 0;
+    }
+    #direct_add_form .modal-body-form .smis_form > div > input[type='text'],
+    #direct_add_form .modal-body-form .smis_form > div > input[type='password'],
+    #direct_add_form .modal-body-form .smis_form > div > select,
+    #direct_add_form .modal-body-form .smis_form > div > textarea,
+    #direct_add_form .modal-body-form .smis_form > div > .select2-container,
+    #direct_add_form .modal-body-form .smis_form > div > .input-group{
+        width:100% !important;
+    }
+}

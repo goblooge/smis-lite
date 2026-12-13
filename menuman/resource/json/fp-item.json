@@ -1,0 +1,25 @@
+{
+    "variant-list": [
+        {
+            "variant_price": 1,
+            "variant_price_currency":1,
+            "id_variant": 1,
+            "variant_name": 1,
+            "variant_number": 1,
+            "variant_description": 1,
+            "modifier_group_exclude": "[1,2,3]",
+            
+        }
+    ],
+    "id_item": 1,
+    "id_cart": 1,
+    "photo": 1,
+    "photo-display":"none",
+    "description": 1,
+    "price": 1,
+    "noted": 1,
+    "is_cart": 1,
+    "current_variant": 1,
+    "item_name": 1,
+    "item_price": 1
+}

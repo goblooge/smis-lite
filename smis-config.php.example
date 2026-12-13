@@ -1,0 +1,25 @@
+<?php
+/*
+ * SMIS Lite configuration example.
+ * Copy this file to smis-config.php and adjust your database credentials,
+ * or open the web root in your browser to run the built-in installer.
+ */
+
+define('SMIS_SERVER', 'localhost');
+define('SMIS_USERNAME', 'root');
+define('SMIS_PASSWORD', '');
+define('SMIS_DATABASE', 'smis_lite');
+define('SMIS_PHP_MODE', 'mysqli');
+define('SMIS_PORT', 3306);
+
+define('SMIS_SESSION_PREFIX', 'smis_lite');
+define('SMIS_HTACCESS', 0);
+define('SMIS_BASE_URL', 'http://127.0.0.1:8088/');
+
+define('SMIS_THOUSAND_SEPARATOR', '.');
+define('SMIS_DECIMAL_SEPARATOR', ',');
+define('SMIS_CURRENCY_PRECISION', 2);
+define('SMIS_CURRENCY', 'Rp.');
+define('SMIS_DATE_FORMAT', 'd-m-Y');
+define('SMIS_DATETIME_FORMAT', 'd-m-Y H:i:s');
+define('SMIS_TIME_FORMAT', 'H:i:s');

@@ -1,0 +1,12 @@
+.btn-topx{
+    
+}
+#summary_list > tr:last-child{
+    background-color: #F86A0D59;
+}
+
+tr .ffd{
+    background-color: #f86a0d;
+    width: -webkit-fill-available;
+    height: 3px;
+}

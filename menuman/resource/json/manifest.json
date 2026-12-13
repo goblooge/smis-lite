@@ -1,0 +1,31 @@
+{
+  "name": "Megapos",
+  "short_name": "Megapos",
+  "start_url": "index.html",
+  "display": "standalone",
+  "theme_color": "#ff5d34",
+  "background_color": "#ff5d34",
+  "orientation": "landscape-primary",
+  "icons": [
+    {
+      "src": "/menuman/resource/image/icon-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/menuman/resource/image/icon-256x256.png",
+      "type": "image/png",
+      "sizes": "256x256"
+    },
+    {
+      "src": "/menuman/resource/image/icon-384x384.png",
+      "type": "image/png",
+      "sizes": "384x384"
+    },
+    {
+      "src": "/menuman/resource/image/icon-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

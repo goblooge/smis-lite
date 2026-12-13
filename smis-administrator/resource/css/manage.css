@@ -1,0 +1,295 @@
+#container_table_manage {
+	overflow: visible;
+}
+
+#table_manage {
+	border: 0;
+	background: transparent;
+	margin-top: 10px;
+}
+
+#table_manage caption,
+#table_manage thead:not(.manage-user-card-footer-wrap) {
+	display: none;
+}
+
+#table_manage,
+#table_manage tbody {
+	display: block;
+	width: 100%;
+}
+
+#table_manage tbody#manage_list {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(340px, 1fr));
+	gap: 16px;
+}
+
+#table_manage .manage-user-card-row {
+	display: block;
+}
+
+#table_manage .manage-user-card-row > td {
+	display: block;
+	padding: 0;
+	border: 0;
+	background: transparent;
+}
+
+.manage-user-card {
+	display: grid;
+	grid-template-columns: minmax(210px, .95fr) minmax(250px, 1.2fr);
+	gap: 18px;
+	min-height: 310px;
+	padding: 24px 18px 18px 22px;
+	border: 1px solid #d7e2ef;
+	border-left: 4px solid #2b7bbb;
+	background: #fff;
+	box-shadow: 0 10px 24px rgba(31, 51, 73, 0.08);
+	transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.manage-user-card:hover {
+	transform: translateY(-2px);
+	border-left-color: #27a36a;
+	box-shadow: 0 16px 32px rgba(31, 51, 73, 0.13);
+}
+
+.manage-user-card-profile {
+	display: flex;
+	align-items: flex-start;
+	justify-content: center;
+	padding: 6px 18px 0 0;
+	border-right: 1px solid #e4edf6;
+}
+
+.manage-user-profile-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 12px;
+	text-align: center;
+}
+
+.manage-user-photo {
+	flex: 0 0 auto;
+}
+
+.foto-user {
+	width: 150px;
+	height: 150px;
+	object-fit: cover;
+	border: 4px solid #fff;
+	background: #edf3f9;
+	box-shadow: 0 14px 28px rgba(31, 51, 73, 0.20);
+}
+
+.foto-user-empty {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: #2b7bbb;
+	font-size: 64px;
+}
+
+.manage-user-title {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+	min-width: 0;
+	max-width: 190px;
+}
+
+.manage-user-title strong {
+	color: #16314e;
+	font-size: 20px;
+	line-height: 1.2;
+}
+
+.manage-user-title span {
+	color: #5e7894;
+	font-size: 12px;
+}
+
+.manage-user-card-content {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+	color: #20384f;
+}
+
+.manage-user-card-action,
+.manage-user-card-field {
+	display: grid;
+	grid-template-columns: 96px minmax(0, 1fr);
+	align-items: center;
+	gap: 8px;
+	min-height: 38px;
+	border-bottom: 1px solid #e4edf6;
+}
+
+.manage-user-card-action {
+	justify-content: end;
+}
+
+.manage-user-card-label {
+	color: #607894;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+}
+
+.manage-user-card-value {
+	line-height: 1.35;
+	word-break: break-word;
+}
+
+.manage-user-card-action-buttons {
+	display: flex;
+	justify-content: flex-start;
+}
+
+.manage-user-card-action-buttons .btn-group,
+.manage-user-card-action-buttons .btn-group-smis,
+#table_manage .btn-group,
+#table_manage .btn-group-smis {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+#table_manage .label,
+#table_manage .badge {
+	display: inline-flex;
+	align-items: center;
+	width: fit-content;
+	border-radius: 2px;
+	padding: 3px 7px;
+	font-size: 11px;
+	line-height: 1.2;
+	text-transform: capitalize;
+}
+
+#table_manage .btn {
+	border-radius: 2px;
+}
+
+.manage-user-card-footer-wrap,
+.manage-user-card-footer-wrap tr,
+.manage-user-card-footer-wrap td {
+	display: block;
+	width: 100%;
+	border: 0;
+	background: transparent;
+	padding: 0;
+}
+
+.manage-user-card-footer {
+	display: grid;
+	grid-template-columns: minmax(220px, 1fr) auto auto minmax(160px, 220px);
+	align-items: center;
+	gap: 12px;
+	margin-top: 14px;
+	margin-bottom: 14px;
+	padding: 14px;
+	border: 1px solid #d7e2ef;
+	background: #fff;
+	box-shadow: 0 8px 20px rgba(31, 51, 73, 0.06);
+}
+
+.manage-user-card-footer-search .input-append,
+.manage-user-card-footer-search .btn-group {
+	display: flex;
+	width: 100%;
+	margin: 0;
+}
+
+.manage-user-card-footer-search input,
+.manage-user-card-footer-search .search_text {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.manage-user-card-footer-pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-width: 90px;
+}
+
+.manage-user-card-footer-actions {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.manage-user-card-footer-actions .btn-group,
+.manage-user-card-footer-actions .btn-group-smis {
+	display: inline-flex;
+	margin: 0;
+	white-space: nowrap;
+}
+
+.manage-user-card-footer-pagination .pagination,
+.manage-user-card-footer-pagination ul {
+	margin: 0;
+}
+
+.manage-user-card-footer-limit {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 8px;
+}
+
+.manage-user-card-footer-label {
+	color: #607894;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+}
+
+.manage-user-card-footer-limit select {
+	width: 100%;
+	max-width: 190px;
+	margin: 0;
+}
+
+@media (max-width: 1180px) {
+	#table_manage tbody#manage_list {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 680px) {
+	.manage-user-card {
+		grid-template-columns: 1fr;
+	}
+
+	.manage-user-card-profile {
+		padding-right: 0;
+		padding-bottom: 14px;
+		border-right: 0;
+		border-bottom: 1px solid #e4edf6;
+	}
+
+	.manage-user-card-action,
+	.manage-user-card-field {
+		grid-template-columns: 1fr;
+		align-items: flex-start;
+		padding: 8px 0;
+	}
+
+	.manage-user-card-footer {
+		grid-template-columns: 1fr;
+		align-items: stretch;
+	}
+
+	.manage-user-card-footer-pagination,
+	.manage-user-card-footer-limit {
+		justify-content: flex-start;
+	}
+}

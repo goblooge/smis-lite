@@ -1,0 +1,10 @@
+@media screen  and (max-width:1024px) and (min-width:1200px) and (orientation: landscape) {
+    .menu{width: 200px;}
+    .nav-up{width: 200px;}
+    .nav-down{width: 200px;}
+    .menu > div.cat{width: 180px;}
+    .content{left: 180px;}
+    span#title{margin-left: -100px;}
+    .search-box{right: 300px;}
+    .cart .item .item-identity .name{max-width: 135px; line-height: 18px; margin-top: -15px;}
+}

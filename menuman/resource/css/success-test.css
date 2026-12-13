@@ -1,0 +1,56 @@
+#receipt_print{
+    width: 70mm;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#receipt_print h1,h2,h3,h4,h5{
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+#receipt_print .receipt_title{
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+#receipt_print .noted{
+    border-bottom: 1px solid black;
+}
+
+#receipt_print .btom{
+    border-bottom:1px solid black;
+}
+
+#receipt_print .btop{
+    border-top:1px solid black;
+}
+
+#receipt_print .item{
+    font-size: 17px !important;
+    font-weight:800 !important;
+}
+
+#receipt_print .variant{
+    font-size: 16px;
+    font-style: italic;
+    font-weight:800;
+}
+.center{
+    text-align: center;
+}
+
+.right{
+    text-align: right;
+}
+
+.bold{
+    font-weight: 800;
+}
+
+@page{
+    margin-top: 0;
+    margin-left: 1mm;
+    margin-right: 1mm;
+    margin-bottom: 0;
+}

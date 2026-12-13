@@ -1,0 +1,33 @@
+<?php
+global $wpdb;
+require_once "smis-base/class/DBCreator.php";
+require_once "smis-administrator/resource/database/table/smis_adm_directory.php";
+require_once "smis-administrator/resource/database/table/smis_adm_entity_response.php";
+require_once "smis-administrator/resource/database/table/smis_adm_error.php";
+require_once "smis-administrator/resource/database/table/smis_adm_log_list.php";
+require_once "smis-administrator/resource/database/table/smis_adm_log.php";
+require_once "smis-administrator/resource/database/table/smis_adm_log_api.php";
+require_once "smis-administrator/resource/database/table/smis_adm_settings.php";
+require_once "smis-administrator/resource/database/table/smis_adm_upload.php";
+require_once "smis-administrator/resource/database/table/smis_adm_user.php";
+require_once "smis-administrator/resource/database/table/smis_adm_user_auth.php";
+require_once "smis-administrator/resource/database/table/smis_adm_device_bind_request.php";
+require_once "smis-administrator/resource/database/table/smis_adm_fast_login.php";
+require_once "smis-administrator/resource/database/table/smis_base_notification.php";
+require_once "smis-administrator/resource/database/table/smis_adm_external_resource.php";
+require_once "smis-administrator/resource/database/table/smis_adm_patron.php";
+require_once "smis-administrator/resource/database/table/smis_adm_language_detail.php";
+require_once "smis-administrator/resource/database/table/smis_adm_language.php";
+require_once "smis-administrator/resource/database/table/smis_adm_login.php";
+require_once "smis-administrator/resource/database/table/smis_adm_login_attempt.php";
+require_once "smis-administrator/resource/database/table/smis_adm_print.php";
+require_once "smis-administrator/resource/database/table/smis_adm_print_settings.php";
+require_once "smis-administrator/resource/database/table/smis_adm_printer.php";
+require_once "smis-administrator/resource/database/table/smis_adm_reloader.php";
+require_once "smis-administrator/resource/database/table/smis_adm_table_profile.php";
+require_once "smis-administrator/resource/database/table/smis_base_broker_event.php";
+require_once "smis-administrator/resource/database/table/smis_base_event.php";
+
+require_once "smis-administrator/resource/database/view/smis_table.php";
+require_once "smis-administrator/resource/database/data/direct.php";
+require_once "smis-administrator/resource/database/data/event-manager.php";

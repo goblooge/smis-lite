@@ -1,0 +1,22 @@
+$(document).ready(function(){
+
+    money_log.truncate = function(){
+        var self		= this;
+        var del_data	= this.getRegulerData();
+        del_data['command'] = "truncate";
+        del_data['machine'] = money_log.get("machine");
+        
+        bootbox.confirm("Are You Sure want to Remove All the Data ? <br><strong>warning this process cannot be undone, it will clean and clear all the data in database and cannot be restore</strong>", function(result) {
+            if(result){
+                showLoading();
+                 $.post('',del_data,function(res){
+                     getContent(res);
+                     self.view();
+                     dismissLoading();
+                 });
+            }
+         }); 
+        
+        return this;
+    }
+});

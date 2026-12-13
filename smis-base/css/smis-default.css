@@ -1,0 +1,1036 @@
+/* ========================================
+   SMIS DEFAULT STYLESHEET
+   ======================================== */
+
+/* ========================================
+   IMPORTS
+   ======================================== */
+@import url("../../smis-base/css/smis-base-turn.css");
+@import url("../../smis-base/css/smis-base-safethree.css");
+@import url("../../smis-base/css/smis-base-summernote.css");
+@import url("../../smis-base/css/smis-base-bootstrap-panel.css");
+@import url("../../smis-base/css/smis-base-bootstrap-listgroup.css");
+@import url("../../smis-base/css/smis-base-bootstrap.css");
+@import url("../../smis-base/css/smis-base-tree.css");
+@import url("../../smis-base/css/smis-base-print.css");
+@import url("../../smis-framework/bootstrap/css/bootstrap.min.css");
+@import url("../../smis-framework/bootstrap/css/bootstrap-responsive.min.css");
+@import url("../../smis-framework/bootstrap/css/slider.css");
+@import url("../../smis-framework/bootstrap/css/summernote.css");
+@import url("../../smis-framework/bootstrap/css/bootstrap-colorpicker.css");
+@import url("../../smis-libs-out/fontawesome/css/all.css");
+
+/* ========================================
+   BASE STYLES
+   ======================================== */
+body {
+  background: var(--list-color);
+  font-size: 14px !important;
+}
+
+body,
+td,
+th {
+  font-size: 14px !important;
+}
+
+/* ========================================
+   LAYOUT & CONTAINERS
+   ======================================== */
+.smis #smis_window_wrapper {
+  background: #E9EAED;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.smis #smis_window #smis_control_top {
+  border-bottom: 1px dashed var(--list-color);
+}
+
+#smis_container a {
+  color: var(--list-color);
+}
+
+#smis_container a.btn-warning,
+#smis_container a.btn-danger,
+#smis_container a.btn-info,
+#smis_container a.btn-primary,
+#smis_container a.btn-inverse,
+#smis_container a.btn-success {
+  color: #FFF;
+}
+
+.i_container > .smis_sidebar {
+  background: var(--list-color) !important;
+}
+
+#spacer {
+  border-top: none !important;
+}
+
+/* ========================================
+   NAVIGATION
+   ======================================== */
+.smis #navigator {
+  -webkit-box-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+  -moz-box-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .35);
+  min-width: 100% !important;
+  z-index: 100;
+  zoom: 1;
+}
+
+#navigator .navbar .navbar-inner,
+.smis-event-sidebar-header,
+.smis-event-sidebar-trigger {
+  background-color: var(--background-color) !important;
+}
+
+#navigator > div > div > div > ul > li > a {
+  font-family: helevetica, helvetyca, arial, sans serif !important;
+  font-size: 13px !important;
+  font-weight: bold !important;
+}
+
+#navigator > div > div > div > ul > li > ul > li > a {
+  font-family: helevetica, helvetyca, arial, sans serif !important;
+  font-size: 13px !important;
+}
+
+#navigator > div > div > div > ul > li > a:hover {
+  background: var(--nav-bg-color) !important;
+}
+
+/* ========================================
+   SIDEBAR
+   ======================================== */
+#sidebar {
+  border-bottom: solid 1px var(--strip-color);
+  border-top: solid 1px var(--strip-color);
+}
+
+#sidebar > ul > li > a {
+  color: var(--list-color);
+  font-weight: 800;
+}
+
+#sidebar > ul > li > ul > li > a {
+  color: var(--list-color);
+}
+
+#sidebar > ul.side-nav > li > a.collapsed {
+  -webkit-transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  -moz-transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  -o-transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  background-color: var(--background-color) !important;
+  border-bottom: solid 1px var(--strip-color) !important;
+}
+
+#sidebar > ul.side-nav > li > a.collapsed:hover {
+  background-color: var(--nav-bg-hover) !important;
+}
+
+#sidebar > ul.side-nav > li > a {
+  background-color: var(--list-color) !important;
+  border-bottom: none !important;
+  color: var(--sidebar-hover) !important;
+  font-size: 15px !important;
+  line-height: 25px;
+}
+
+#sidebar > ul.side-nav > li > ul {
+  background: var(--list-color) !important;
+}
+
+#sidebar > ul.side-nav > li > ul > li {
+  height: 30px !important;
+}
+
+#sidebar > ul.side-nav > li > ul > li > a {
+  -webkit-transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  -moz-transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  -o-transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  transition: color 250ms ease-in-out, background-color 250ms ease-in-out;
+  color: var(--sidebar-hover) !important;
+  font-size: 14px !important;
+  line-height: 30px;
+}
+
+#sidebar > ul.side-nav > li > ul > li:hover {
+  background: var(--sidebar-li-hover) !important;
+}
+
+#sidebar > ul.side-nav > li > ul > li a:hover {
+  color: #fcfcfc !important;
+  font-size: 14px !important;
+  font-weight: 500;
+  text-decoration: none !important;
+}
+
+.smis_sidebar {
+  border-right: solid 3px var(--list-color);
+}
+
+/* ========================================
+   FORMS
+   ======================================== */
+.smis_form > div > label {
+  color: var(--list-color);
+}
+
+textarea:focus,
+select:focus,
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="datetime"]:focus,
+input[type="datetime-local"]:focus,
+input[type="date"]:focus,
+input[type="month"]:focus,
+input[type="time"]:focus,
+input[type="week"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+input[type="url"]:focus,
+input[type="search"]:focus,
+input[type="tel"]:focus,
+input[type="color"]:focus,
+.uneditable-input:focus {
+  -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(71, 99, 158, 0.6);
+  -moz-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(71, 99, 158, 0.6);
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075), 0 0 8px rgba(71, 99, 158, 0.6);
+  border-color: rgba(71, 99, 158, 0.8);
+  outline: 0;
+  outline: thin dotted \9;
+}
+
+/* ========================================
+   BUTTONS
+   ======================================== */
+.btn-primary {
+  background-color: var(--list-color) !important;
+}
+
+.btn-info {
+  background-color: #646669 !important;
+}
+
+.btn-info:hover,
+.btn-info:focus,
+.btn-info:active,
+.btn-info.active,
+.btn-info.disabled,
+.btn-info[disabled] {
+  background-color: var(--list-color) !important;
+  color: #fff;
+}
+
+.btn-special {
+  background-color: #7345b1 !important;
+  color: white !important;
+  text-shadow: none;
+}
+
+.btn-special:hover {
+  background-color: #7f58b3 !important;
+  color: white !important;
+}
+
+.btn-left {
+  float: left !important;
+}
+
+.btn-right {
+  float: right !important;
+}
+
+/* ========================================
+   JUMBO BUTTONS
+   ======================================== */
+.jumbo-btn {
+  -webkit-box-shadow: 0 2px 0 rgba(0, 0, 0, .015);
+  -webkit-transition: all .3s cubic-bezier(.645, .045, .355, 1);
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -ms-touch-action: manipulation;
+  background: #fff;
+  background-image: none;
+  border: 1px solid #d9d9d9;
+  border-radius: 2px;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .015);
+  color: rgba(0, 0, 0, .85);
+  cursor: pointer;
+  display: inline-block;
+  font-size: xx-large;
+  font-weight: 400;
+  height: 80px;
+  line-height: 80px;
+  padding: 4px 15px;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: all .3s cubic-bezier(.645, .045, .355, 1);
+  user-select: none;
+  white-space: nowrap;
+}
+
+.jumbo-btn:hover {
+  text-decoration: none;
+}
+
+.jumbo-round {
+  border-radius: 32px;
+}
+
+.jumbo-btn-primary {
+  -webkit-box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  background: #fff;
+  border-color: #08c;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  color: #08c;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .12);
+}
+
+.jumbo-btn-primary:focus,
+.jumbo-btn-primary:hover {
+  background: #08c;
+  border-color: -#08c;
+  color: #fff;
+}
+
+.jumbo-btn-success {
+  -webkit-box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  background: #fff;
+  border-color: #5bb75b;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  color: #5bb75b;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .12);
+}
+
+.jumbo-btn-success:focus,
+.jumbo-btn-success:hover {
+  background: #5bb75b;
+  border-color: -#5bb75b;
+  color: #fff;
+}
+
+.jumbo-btn-warning {
+  -webkit-box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  background: #fff;
+  border-color: #faa732;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  color: #faa732;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .12);
+}
+
+.jumbo-btn-warning:focus,
+.jumbo-btn-warning:hover {
+  background: #faa732;
+  border-color: -#faa732;
+  color: #fff;
+}
+
+.jumbo-btn-info {
+  -webkit-box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  background: #fff;
+  border-color: #5bc0de;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  color: #5bc0de;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .12);
+}
+
+.jumbo-btn-info:focus,
+.jumbo-btn-info:hover {
+  background: #5bc0de;
+  border-color: -#5bc0de;
+  color: #fff;
+}
+
+.jumbo-btn-danger {
+  -webkit-box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  background: #fff;
+  border-color: #da4f49;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  color: #da4f49;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .12);
+}
+
+.jumbo-btn-danger:focus,
+.jumbo-btn-danger:hover {
+  background: #da4f49;
+  border-color: -#da4f49;
+  color: #fff;
+}
+
+.jumbo-btn-inverse {
+  -webkit-box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  background: #fff;
+  border-color: #363636;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  color: #363636;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .12);
+}
+
+.jumbo-btn-inverse:focus,
+.jumbo-btn-inverse:hover {
+  background: #363636;
+  border-color: -#363636;
+  color: #fff;
+}
+
+.jumbo-btn-special {
+  -webkit-box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  background: #fff;
+  border-color: #7345b1;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .045);
+  color: #7345b1;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .12);
+}
+
+.jumbo-btn-inverse:focus,
+.jumbo-btn-inverse:hover {
+  background: #7345b1;
+  border-color: -#7345b1;
+  color: #fff;
+}
+
+/* ========================================
+   FLOATING BUTTONS
+   ======================================== */
+.floating-btn {
+  border: 1px solid var(--list-color);
+  border-radius: 100px;
+  box-shadow: 0px 17px 10px -10px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  padding: 10px;
+  position: absolute;
+  transition: all ease-in-out 300ms;
+  z-index: 1000;
+}
+
+.floating-btn i {
+  padding-top: 4px;
+}
+
+.floating-btn:hover {
+  box-shadow: 0px 37px 20px -15px rgba(0, 0, 0, 0.2);
+  transform: translate(0px, -10px);
+}
+
+.floating-top-left {
+  left: 10;
+  top: 10;
+}
+
+.floating-top-right {
+  right: 10;
+  top: 10;
+}
+
+.floating-bottom-right {
+  bottom: 10;
+  right: 10;
+}
+
+.floating-bottom-left {
+  bottom: 10;
+  left: 10;
+}
+
+.floating-big {
+  padding: 20px !important;
+}
+
+.big-circle {
+  border-radius: 200px;
+  height: 200;
+  line-height: 200px;
+  padding: 0;
+  width: 200;
+}
+
+.big-circle i {
+  background: white;
+  border-radius: 400px;
+  font-size: 100px;
+  height: 160px;
+  line-height: 160px;
+  margin-top: 15px;
+  width: 160px;
+}
+
+.btn-danger.big-circle i {
+  color: #da4f49;
+}
+
+.btn-danger.big-circle:hover i {
+  color: #bd362f;
+}
+
+/* ========================================
+   TABLES
+   ======================================== */
+.table thead tr th,
+.table tfoot tr td,
+.modal-header h3 {
+  color: var(--list-color);
+  font-family: helevetica, helvetyca, arial, sans serif !important;
+  font-style: normal !important;
+}
+
+.table-condensed tr:nth-child(even) td {
+  background: #F3F5F5;
+}
+
+.table-condensed tr:nth-child(odd) td {
+  background: #FFF;
+}
+
+table.table-condensed tbody tr:hover td {
+  background: transparent !important;
+}
+
+table.table-condensed tbody tr:hover {
+  background: #E7E8EB;
+}
+
+.plugintable {
+  background: #F1F1F1 !important;
+}
+
+/* ========================================
+   PAGINATION
+   ======================================== */
+.pagination ul > li > a {
+  background-color: var(--list-color) !important;
+}
+
+.pagination ul > .active > a,
+.pagination ul > .active > span {
+  color: var(--list-color) !important;
+}
+
+/* ========================================
+   ALERTS
+   ======================================== */
+.alert {
+  position: relative;
+  border: 1px solid #d7e5f3 !important;
+  border-left-width: 4px !important;
+  border-radius: 0 !important;
+  background: #f8fbff !important;
+  color: #183653 !important;
+  box-shadow: 0 10px 24px rgba(25, 68, 110, 0.06);
+  margin: 12px 0 !important;
+  padding: 14px 18px 14px 20px !important;
+  text-shadow: none !important;
+}
+
+.alert h4 {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 0 4px !important;
+}
+
+.alert .close {
+  color: inherit;
+  opacity: 0.45;
+  right: 0;
+  text-shadow: none;
+  top: 0;
+}
+
+.alert .close:hover {
+  opacity: 0.75;
+}
+
+.smis-alert-card {
+  min-height: 58px;
+}
+
+.smis-alert-card h4 + * {
+  margin-top: 4px;
+}
+
+.alert-info {
+  background-color: #f3f8ff !important;
+  border-color: #cfe1f5 !important;
+  border-left-color: #2476b6 !important;
+  color: #173d61 !important;
+}
+
+.alert-info h4 {
+  color: #1765a2 !important;
+}
+
+.alert-success {
+  background-color: #f3fbf1 !important;
+  border-color: #d6ebd0 !important;
+  border-left-color: #3b8f45 !important;
+  color: #245b2a !important;
+}
+
+.alert-success h4 {
+  color: #347d3d !important;
+}
+
+.alert-warning {
+  background-color: #fff9eb !important;
+  border-color: #f0dfb7 !important;
+  border-left-color: #c58a22 !important;
+  color: #765417 !important;
+}
+
+.alert-warning h4 {
+  color: #b07b26 !important;
+}
+
+.alert-danger,
+.alert-error {
+  background-color: #fff1f2 !important;
+  border-color: #f0c7cc !important;
+  border-left-color: #c0444f !important;
+  color: #7f1f29 !important;
+}
+
+.alert-danger h4,
+.alert-error h4 {
+  color: #b64049 !important;
+}
+
+/* ========================================
+   LABELS & BADGES
+   ======================================== */
+.label-info,
+.badge-info {
+  background-color: var(--list-color) !important;
+}
+
+/* ========================================
+   TABS
+   ======================================== */
+.smis-tabs li a {
+  color: var(--list-color) !important;
+}
+
+.smis-tabs .smis-tabs-content {
+  background: #fff;
+  border-bottom: none !important;
+  border-color: #e5e6e9 #dfe0e4 #d0d1d5 !important;
+  border-left: none !important;
+  border-right: none !important;
+  bottom: 0;
+  height: auto !important;
+  min-height: 85%;
+  overflow-x: visible;
+  padding: 20px;
+}
+
+.tabs-left > .nav-tabs {
+  margin-right: 0px !important;
+}
+
+.tabs-right > .nav-tabs {
+  margin-left: 0px !important;
+}
+
+.tab-content {
+  height: 87%;
+}
+
+/* ========================================
+   DROPDOWNS
+   ======================================== */
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus,
+.dropdown-submenu:hover > a,
+.dropdown-submenu:focus > a,
+.dropdown-menu > .active > a,
+.dropdown-menu > .active > a:hover,
+.dropdown-menu > .active > a:focus {
+  background-color: var(--list-color) !important;
+  background-image: -moz-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: -webkit-gradient(linear, 0 0, 0 100%, from(var(--list-color)), to(var(--list-color))) !important;
+  background-image: -webkit-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: -o-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: linear-gradient(to bottom, var(--list-color), var(--list-color)) !important;
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ff4B7A2D', endColorstr='#ff4B7A2D', GradientType=0) !important;
+}
+
+ul.dropdown-menu > li > a {
+  text-align: left;
+}
+
+.navbar-login ul.dropdown-menu {
+  margin-left: -64px !important;
+}
+
+/* ========================================
+   SLIDERS
+   ======================================== */
+.slider-handle {
+  -webkit-box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 1px 2px rgba(0, 0, 0, .05);
+  -moz-box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 1px 2px rgba(0, 0, 0, .05);
+  background-color: var(--list-color) !important;
+  background-image: -moz-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: -webkit-gradient(linear, 0 0, 0 100%, from(var(--list-color)), to(var(--list-color))) !important;
+  background-image: -webkit-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: -o-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: linear-gradient(to bottom, var(--list-color), var(--list-color)) !important;
+  background-repeat: repeat-x;
+  border: 0 solid transparent;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 1px 2px rgba(0, 0, 0, .05);
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ff4B7A2D', endColorstr='#ff4B7A2D', GradientType=0);
+  height: 20px;
+  opacity: .8;
+  position: absolute;
+  width: 20px;
+}
+
+span.switch-primary {
+  background: var(--list-color) !important;
+}
+
+/* ========================================
+   DATE PICKERS
+   ======================================== */
+.datetimepicker table tr td.active.active,
+.datetimepicker table tr td.active.disabled.active,
+.datetimepicker table tr td.active.disabled:active,
+.datetimepicker table tr td.active.disabled:hover.active,
+.datetimepicker table tr td.active.disabled:hover:active,
+.datetimepicker table tr td.active:active,
+.datetimepicker table tr td.active:hover.active,
+.datetimepicker table tr td.active:hover:active,
+.datepicker td.active.active,
+.datepicker td.active.disabled,
+.datepicker td.active:active,
+.datepicker td.active:focus,
+.datepicker td.active:hover,
+.datepicker td.active:hover.active,
+.datepicker td.active:hover.disabled,
+.datepicker td.active:hover:active,
+.datepicker td.active:hover:focus,
+.datepicker td.active:hover:hover,
+.datepicker td.active:hover[disabled],
+.datepicker td.active[disabled] {
+  background-color: var(--list-color) !important;
+  color: #fff;
+}
+
+.datetimepicker table tr td.active.active,
+.datetimepicker table tr td.active.disabled,
+.datetimepicker table tr td.active.disabled.active,
+.datetimepicker table tr td.active.disabled.disabled,
+.datetimepicker table tr td.active.disabled:active,
+.datetimepicker table tr td.active.disabled:hover,
+.datetimepicker table tr td.active.disabled:hover.active,
+.datetimepicker table tr td.active.disabled:hover.disabled,
+.datetimepicker table tr td.active.disabled:hover:active,
+.datetimepicker table tr td.active.disabled:hover:hover,
+.datetimepicker table tr td.active.disabled:hover[disabled],
+.datetimepicker table tr td.active.disabled[disabled],
+.datetimepicker table tr td.active:active,
+.datetimepicker table tr td.active:hover,
+.datetimepicker table tr td.active:hover.active,
+.datetimepicker table tr td.active:hover.disabled,
+.datetimepicker table tr td.active:hover:active,
+.datetimepicker table tr td.active:hover:hover,
+.datetimepicker table tr td.active:hover[disabled],
+.datetimepicker table tr td.active[disabled] {
+  background-color: var(--list-color) !important;
+  color: #fff;
+}
+
+.datetimepicker table tr td span.active.active,
+.datetimepicker table tr td span.active.disabled,
+.datetimepicker table tr td span.active.disabled.active,
+.datetimepicker table tr td span.active.disabled.disabled,
+.datetimepicker table tr td span.active.disabled:active,
+.datetimepicker table tr td span.active.disabled:hover,
+.datetimepicker table tr td span.active.disabled:hover.active,
+.datetimepicker table tr td span.active.disabled:hover.disabled,
+.datetimepicker table tr td span.active.disabled:hover:active,
+.datetimepicker table tr td span.active.disabled:hover:hover,
+.datetimepicker table tr td span.active.disabled:hover[disabled],
+.datetimepicker table tr td span.active.disabled[disabled],
+.datetimepicker table tr td span.active:active,
+.datetimepicker table tr td span.active:hover,
+.datetimepicker table tr td span.active:hover.active,
+.datetimepicker table tr td span.active:hover.disabled,
+.datetimepicker table tr td span.active:hover:active,
+.datetimepicker table tr td span.active:hover:hover,
+.datetimepicker table tr td span.active:hover[disabled],
+.datetimepicker table tr td span.active[disabled] {
+  background-color: var(--list-color) !important;
+}
+
+.datetimepicker table tr td span.active.active,
+.datetimepicker table tr td span.active.disabled.active,
+.datetimepicker table tr td span.active.disabled:active,
+.datetimepicker table tr td span.active.disabled:hover.active,
+.datetimepicker table tr td span.active.disabled:hover:active,
+.datetimepicker table tr td span.active:active,
+.datetimepicker table tr td span.active:hover.active,
+.datetimepicker table tr td span.active:hover:active {
+  background-color: var(--list-color) !important;
+}
+
+.datetimepicker table tr td span.active,
+.datetimepicker table tr td span.active.disabled,
+.datetimepicker table tr td span.active.disabled:hover,
+.datetimepicker table tr td span.active:hover,
+.datepicker td.active,
+.datepicker td.active:hover,
+.datetimepicker table tr td.active,
+.datetimepicker table tr td.active.disabled,
+.datetimepicker table tr td.active.disabled:hover,
+.datetimepicker table tr td.active:hover {
+  background-color: #088510 !important;
+  background-image: -moz-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: -webkit-gradient(linear, 0 0, 0 100%, from(var(--list-color)), to(var(--list-color))) !important;
+  background-image: -webkit-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: -o-linear-gradient(top, var(--list-color), var(--list-color)) !important;
+  background-image: linear-gradient(to bottom, var(--list-color), var(--list-color)) !important;
+  background-repeat: repeat-x;
+  border-color: var(--list-color) var(--list-color) var(--list-color) !important;
+  border-color: rgba(0, 0, 0, .1) rgba(0, 0, 0, .1) rgba(0, 0, 0, .25);
+  color: #fff;
+  filter: progid:DXImageTransform.Microsoft.gradient(enabled=false);
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, .25);
+}
+
+/* ========================================
+   SCROLLBARS
+   ======================================== */
+::-webkit-scrollbar {
+  background-color: var(--list-color);
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--list-color);
+}
+
+::-webkit-scrollbar-thumb:vertical {
+  border-left: solid 1px var(--list-color);
+  border-right: solid 1px var(--list-color);
+}
+
+::-webkit-scrollbar-thumb:horizontal {
+  border-bottom: solid 1px var(--list-color);
+  border-top: solid 1px var(--list-color);
+}
+
+/* ========================================
+   MISCELLANEOUS
+   ======================================== */
+div.strip {
+  border-bottom: 1px solid #e5e5e5 !important;
+  color: var(--main-color) !important;
+  overflow-wrap: break-word;
+}
+
+#salman_list tr td:first-child i {
+  color: var(--list-color);
+}
+
+.page-header-calendar h3 {
+  color: var(--list-color);
+}
+
+.modal-header a.close > i {
+  color: var(--list-color);
+}
+
+#smis_notification {
+  background: var(--nav-bg-color) !important;
+  color: var(--list-color);
+  font-size: 13px !important;
+}
+
+.maincolor {
+  color: var(--list-color) !important;
+}
+
+caption,
+legend,
+#breadcrumb,
+.side-nav > li > a:hover,
+.side-nav > li > ul > li,
+.dropdown-menu > li > ul > li > a,
+h2 {
+  color: var(--list-color) !important;
+}
+
+.brand,
+legend,
+.table thead tr th,
+.table tfoot tr td,
+.modal-header h3 {
+  font-family: helevetica, helvetyca, arial, sans serif !important;
+  font-style: normal !important;
+}
+
+caption {
+  font-family: helevetica, helvetyca, arial, sans serif !important;
+  font-size: 19px !important;
+  font-style: normal !important;
+}
+
+.loading {
+  background: var(--list-color);
+}
+
+.note-editor .note-toolbar {
+  border-bottom: var(--list-color);
+}
+
+#user_identity #search_menu_box {
+  background: #e9eaed !important;
+  border: solid 1px #e9eaed !important;
+  border-radius: 0px !important;
+  margin-top: 5px !important;
+  width: 140px !important;
+}
+
+ul.typeahead > li.active a {
+  color: white !important;
+}
+
+#findloc {
+  float: left;
+}
+
+.gone {
+  display: none;
+  max-height: 0px;
+  max-width: 0px;
+  overflow: hidden;
+}
+
+.dmage {
+  height: 70px;
+  object-fit: cover;
+  width: 70px;
+}
+
+.half-container {
+  width: 100%;
+}
+
+.half {
+  float: right;
+  margin-left: 1%;
+  margin-right: 1%;
+  width: 48%;
+}
+
+.half-center {
+  text-align: center;
+}
+
+.half-left {
+  text-align: left;
+}
+
+.half-right {
+  text-align: right;
+}
+
+/* ========================================
+   FLOATING MENU
+   ======================================== */
+#float-menu {
+  background: #333333;
+  border: solid 1px #aaa;
+  bottom: 10px;
+  color: white;
+  display: block;
+  font-size: 25px;
+  left: 10px;
+  padding: 5px;
+  position: fixed;
+}
+
+/* ========================================
+   MEDIA QUERIES
+   ======================================== */
+@media (min-width: 979px) {
+  #float-menu {
+    display: none;
+  }
+
+  div#navigator .dropdown-menu > li > a {
+    color: var(--list-color) !important;
+  }
+
+  div#navigator .dropdown-menu > li > a:hover {
+    color: #eee !important;
+  }
+}
+
+@media (max-width: 979px) {
+  div#navigator .dropdown-menu > li > a {
+    color: var(--list-color) !important;
+  }
+
+  div#navigator .dropdown-menu > li > a:hover {
+    color: #eee !important;
+  }
+
+  .well {
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  .accordion-group {
+    border: 1px solid #8e8e8e6e !important;
+    margin-bottom: 20px !important;
+    padding: 5px !important;
+  }
+
+  .accordion-heading a {
+    font-size: 16px !important;
+  }
+
+  div#navigator .dropdown-menu > li.menu-item > a {
+    color: #fff !important;
+  }
+
+  div#navigator .dropdown-menu > li.menu-item > a:hover {
+    color: #ddd !important;
+  }
+
+  div#navigator .navbar-nav .dropdown-menu > li.menu-item > a {
+    color: var(--list-color) !important;
+  }
+
+  div#navigator .navbar-nav .dropdown-menu > li.menu-item > a:hover {
+    color: #fff !important;
+  }
+
+  div#navigator #dropdown-target .navbar-nav .dropdown-menu > li.menu-item > a {
+    color: #fff !important;
+  }
+
+  div#navigator #dropdown-target .dropdown-menu > li.menu-item > a:hover {
+    color: #ddd !important;
+  }
+}
+
+@media only screen and (max-width: 797px) {
+  #sidebar > ul.side-nav > li > ul > li {
+    height: 40px !important;
+    line-height: 40px !important;
+  }
+
+  #sidebar > ul.side-nav > li > ul > li > a {
+    height: 40px !important;
+    line-height: 40px !important;
+  }
+}

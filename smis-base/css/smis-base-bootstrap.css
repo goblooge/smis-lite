@@ -1,0 +1,572 @@
+/* ========================================
+   SMIS BASE BOOTSTRAP OVERRIDES
+   ======================================== */
+
+/* ========================================
+   RESPONSIVE LAYOUT
+   ======================================== */
+@media (max-width: 767px) {
+  body {
+    padding-left: 0px !important;
+    padding-right: 0px !important;
+  }
+}
+
+/* ========================================
+   BOOTSTRAP OVERRIDES
+   ======================================== */
+.pagination {
+  margin: 0 0 !important;
+}
+
+.table thead tr.success > th,
+.table thead tr.success > td,
+.table tfoot tr.success > th,
+.table tfoot tr.success > td {
+  background-color: #dff0d8;
+}
+
+.table thead tr.error > th,
+.table thead tr.error > td,
+.table tfoot tr.error > th,
+.table tfoot tr.error > td {
+  background-color: #f2dede;
+}
+
+.table thead tr.warning > th,
+.table thead tr.warning > td,
+.table tfoot tr.warning > th,
+.table tfoot tr.warning > td {
+  background-color: #fcf8e3;
+}
+
+.table thead tr.info > th,
+.table thead tr.info > td,
+.table tfoot tr.info > th,
+.table tfoot tr.info > td {
+  background-color: #d9edf7;
+}
+
+.table thead tr.inverse > th,
+.table thead tr.inverse > td,
+.table tfoot tr.inverse > th,
+.table tfoot tr.inverse > td {
+  background-color: #f1f1f1;
+}
+
+.table-hover tbody tr:hover > td,
+.table-hover tbody tr:hover > th {
+  background-color: #B2CCFF;
+}
+
+.table-striped tbody > tr:nth-child(odd) > td,
+.table-striped tbody > tr:nth-child(odd) > th {
+  background-color: #ffffff;
+}
+
+.btn-group select {
+  margin-top: 10px !important;
+}
+
+/* ========================================
+   MODAL SIZES
+   ======================================== */
+.cover_model {
+  bottom: 0 !important;
+  left: 0 !important;
+  margin: auto !important;
+  right: 0 !important;
+  top: 0 !important;
+  width: 100% !important;
+}
+
+.cover_model div.modal-body {
+  height: 85% !important;
+  max-height: 85% !important;
+  min-height: 85% !important;
+}
+
+.height_model div.modal-body {
+  height: 85% !important;
+  max-height: 85% !important;
+  min-height: 85% !important;
+}
+
+@media (min-width: 767px) {
+  .full_model {
+    left: 5% !important;
+    margin: auto !important;
+    width: 90% !important;
+  }
+
+  .half_model {
+    left: 20% !important;
+    margin: auto !important;
+    width: 60% !important;
+  }
+
+  .height_model {
+    left: 20% !important;
+    margin: auto !important;
+    width: 60% !important;
+  }
+}
+
+.screen_model {
+  bottom: 0%;
+  height: 100%;
+  left: 0 !important;
+  margin: auto !important;
+  top: 0 !important;
+  width: 100% !important;
+}
+
+.screen_model .modal-body {
+  min-height: 83% !important;
+}
+
+.screen_model .modal-footer {
+  background-color: white !important;
+}
+
+/* ========================================
+   FORMS
+   ======================================== */
+.smis_form {
+  padding: 20px;
+}
+
+select {
+  max-width: 206px;
+}
+
+.smis_form > div {
+  float: left;
+  padding-left: 20px;
+}
+
+.smis_form > div.input-append,
+.smis_form > div.input-prepend {
+  float: left;
+  padding-left: 0px;
+}
+
+.smis-one-option-input {
+  max-width: 167px;
+  width: 167px;
+}
+
+.smis-two-option-input {
+  max-width: 127px;
+  width: 127px;
+}
+
+.smis_form {
+  padding: 10px;
+}
+
+.normal_model_medium_component label {
+  width: 200px !important;
+}
+
+.half_model_medium_component label {
+  width: 250px !important;
+}
+
+.half_model_big_component label {
+  width: 350px !important;
+}
+
+.height_model_medium_component label {
+  width: 250px !important;
+}
+
+.height_model_big_component label {
+  width: 350px !important;
+}
+
+.full_model_medium_component label {
+  width: 300px !important;
+}
+
+.full_model_big_component label {
+  margin-left: 25px;
+  width: 300px !important;
+}
+
+.smis_form > div label {
+  float: left;
+  height: 20px;
+  margin-top: 12px;
+  width: 100px;
+}
+
+.fcontainer_label {
+  background: #e4e4e4;
+  clear: both !important;
+  display: block;
+  float: none;
+  height: 40px;
+  margin-top: 20px;
+  width: 100% !important;
+}
+
+/* ========================================
+   SMIS ALERTS
+   ======================================== */
+.smis-alert-modal {
+  bottom: 5px;
+  left: 25%;
+  max-width: 50%;
+  min-width: 50%;
+  position: fixed;
+  right: 25%;
+  z-index: 99999;
+}
+
+.alert-inverse {
+  background-color: #F0F0F0 !important;
+  border-color: #CACACA !important;
+  color: #565657 !important;
+}
+
+.alert-inverse h4 {
+  color: #565657 !important;
+}
+
+/* ========================================
+   TAGS INPUT
+   ======================================== */
+.bootstrap-tagsinput {
+  height: 100px;
+  margin-bottom: 10px;
+  width: 192px;
+}
+
+/* ========================================
+   NAVBAR
+   ======================================== */
+.navbar-right {
+  float: right !important;
+}
+
+#navigator .navbar .navbar-inner {
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  -moz-box-shadow: none;
+  background-repeat: repeat-x;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  color: #FFF;
+  filter: none;
+  min-height: 40px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.navbar-inverse .brand,
+.navbar-inverse .nav > li > a {
+  color: #FFF !important;
+  text-shadow: none;
+}
+
+.navbar-inverse .nav li.dropdown.open > .dropdown-toggle,
+.navbar-inverse .nav li.dropdown.active > .dropdown-toggle,
+.navbar-inverse .nav li.dropdown.open.active > .dropdown-toggle {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.navbar .nav > li > .dropdown-menu:before,
+.navbar .nav > li > .dropdown-menu:after {
+  display: none !important;
+}
+
+.dropdown-menu {
+  -moz-border-radius: 0 !important;
+  -o-border-radius: 0 !important;
+  -webkit-border-radius: 0 !important;
+  border-radius: 0px !important;
+  margin: 0px !important;
+}
+
+.navbar-inverse .nav li.dropdown > .dropdown-toggle .caret {
+  border-bottom-color: #FFF !important;
+  border-top-color: #FFF !important;
+}
+
+.btn {
+  -webkit-box-shadow: none !important;
+  -moz-box-shadow: none !important;
+  -o-box-shadow: 0px !important;
+  background-color: #ccc;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  min-height: 20px;
+  min-width: 17px;
+  padding-top: 6px !important;
+}
+
+.brand {
+  font-family: georgia, "Lucida Console";
+  font-style: italic;
+  font-weight: 800 !important;
+}
+
+/* ========================================
+   USER IDENTITY & SPACER
+   ======================================== */
+#spacer {
+  border-top: dashed 1px #FFF;
+  height: 80px;
+  min-height: 80px;
+}
+
+#user_identity > div {
+  color: #FFF;
+  font-size: 18px;
+  padding: 0;
+}
+
+
+
+#user_identity > div:nth-child(1) {
+  float: left;
+  padding: 0px;
+}
+
+#user_identity > div > img {
+  height: auto;
+  line-height: 60px;
+  max-height: 60px;
+  max-width: 70px;
+  padding-left: 4px;
+  padding-right: 15px;
+}
+
+#user_identity > div:nth-child(2) {
+  float: left;
+  font-size: 20px !important;
+  padding-top: 5px;
+  text-align: left;
+  width: 120px;
+}
+
+#user_identity {
+  padding: 10px 2px 2px 2px !important;
+  text-align: center;
+}
+
+#user_identity #search_menu_box {
+  margin-top: 5px;
+  width: 140px;
+}
+
+/* ========================================
+   SIDEBAR
+   ======================================== */
+#sidebar {
+  border-bottom: dashed 1px #FFF;
+  border-top: dashed 1px #FFF;
+  bottom: 0;
+  height: auto;
+  max-height: 100%;
+  max-width: 300px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: absolute;
+  top: 80;
+  width: 300px;
+}
+
+.side-nav > li > a {
+  background-color: #FFF !important;
+  font-size: 15px;
+  padding-bottom: 5px;
+  padding-left: 15px;
+  padding-top: 5px;
+  text-decoration: none;
+  width: 300px;
+}
+
+.side-nav > li > a.collapsed {
+  background-color: transparent !important;
+  color: #FFF;
+}
+
+.side-nav > li > ul {
+  background: #FFF;
+  list-style-type: none;
+  margin: 0;
+  width: 300px;
+}
+
+.side-nav > li > ul > li {
+  width: 300px;
+}
+
+.side-nav > li > ul > li > a {
+  font-size: 14px;
+  padding-left: 30px;
+  width: 220px;
+}
+
+.side-nav > li > ul > li > a > i {
+  width: 18px !important;
+}
+
+.side-nav > li > a:hover {
+  background-color: #FFF !important;
+}
+
+.dropdown-menu > li > a:hover {
+  color: #FFF !important;
+}
+
+.dropdown-menu > li > ul > li > a:hover {
+  color: #FFF !important;
+}
+
+.side-nav > li > a {
+  border-bottom: dashed 1px #FFF;
+  font-size: 18px !important;
+  vertical-align: center;
+}
+
+.side-nav > li > a > i {
+  width: 30px !important;
+}
+
+#sidebar > ul > li > a.collapsed {
+  color: #FFF;
+}
+
+#sidebar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ========================================
+   MODAL STYLES
+   ======================================== */
+.modal {
+  -webkit-border-radius: 0px !important;
+  -webkit-box-shadow: 0 0 0 0 !important;
+  -moz-border-radius: 0px !important;
+  -moz-box-shadow: 0 0 0 0 !important;
+  border: none !important;
+  border-radius: 0px !important;
+  box-shadow: 0 0 0 0 !important;
+}
+
+.table-bordered {
+  -webkit-border-radius: 0px !important;
+  -moz-border-radius: 0px !important;
+  border-radius: 0px !important;
+}
+
+.table-bordered caption+thead tr:first-child th:first-child,
+.table-bordered caption+tbody tr:first-child td:first-child,
+.table-bordered colgroup+thead tr:first-child th:first-child,
+.table-bordered colgroup+tbody tr:first-child td:first-child {
+  -webkit-border-top-left-radius: 0px !important;
+  -moz-border-radius-topleft: 0px !important;
+  border-top-left-radius: 0px !important;
+}
+
+.table-bordered thead:last-child tr:last-child > th:first-child,
+.table-bordered tbody:last-child tr:last-child > td:first-child,
+.table-bordered tbody:last-child tr:last-child > th:first-child,
+.table-bordered tfoot:last-child tr:last-child > td:first-child,
+.table-bordered tfoot:last-child tr:last-child > th:first-child {
+  -webkit-border-bottom-left-radius: 0px !important;
+  -moz-border-radius-bottomleft: 0px !important;
+  border-bottom-left-radius: 0px !important;
+}
+
+/* ========================================
+   PAGINATION
+   ======================================== */
+.pagination ul {
+  border-radius: 0px !important;
+  box-shadow: none !important;
+}
+
+.pagination ul > li {
+  display: inline-block !important;
+}
+
+.pagination ul > li > a {
+  color: #FFF !important;
+}
+
+.pagination ul > .active > a,
+.pagination ul > .active > span {
+  background-color: #FFF !important;
+}
+
+/* ========================================
+   MISCELLANEOUS
+   ======================================== */
+#smis_notification {
+  background-color: #FFF !important;
+  text-shadow: none;
+}
+
+.table thead tr th,
+.table tfoot tr td,
+.modal-header h3 {
+  font-family: tahoma, georgia, "Lucida Console";
+}
+
+#navigator .navbar .navbar-inner {
+  background-image: none;
+}
+
+.maincolorbtn {
+  color: #006dcc !important;
+}
+
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+::-webkit-scrollbar-thumb:vertical {
+  background-color: #FFF;
+}
+
+::-webkit-scrollbar-thumb:horizontal {
+  background-color: #FFF;
+}
+
+.has-switch span.switch-inverse {
+  background: #333 !important;
+  color: #FFF !important;
+}
+
+.modal-body {
+  border: solid 1px #FFF;
+}
+
+.active > a > .typeaheadiv {
+  color: #FFF;
+}
+
+.fcontainer_label {
+  background: #ececec;
+  clear: both !important;
+  display: block;
+  float: none;
+  margin-bottom: 10px;
+  margin-top: 20px;
+  text-align: left;
+  width: 100% !important;
+}
+
+.fcontainer_label label {
+  clear: both !important;
+  display: block;
+  float: none;
+  width: 100% !important;
+}

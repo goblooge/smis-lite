@@ -1,0 +1,314 @@
+@import url("./styles.css");
+
+:root {
+    --main-color: #222222;
+    --strip-color: #ffff00;
+    --list-color: #222222;
+    --background-color: #ffffff;
+    --nav-bg-color: #222222;
+    --nav-bg-hover: #111111;
+    --sidebar-hover: #ffff00 !important;
+    --sidebar-li-hover: #f2f2f2;
+    --color-hover: #222222 !important;
+    --bg-hover: rgba(255, 255, 0, 0.24);
+}
+
+.navbar-inverse .brand,
+.navbar-inverse .nav > li > a {
+    color: var(--main-color) !important;
+}
+
+#user_identity > div > img {
+    border-color: var(--strip-color) !important;
+    background: linear-gradient(145deg, #ffffff, #f3f3f3);
+    box-shadow: 0 0 18px rgba(34, 34, 34, 0.08);
+}
+
+#user_identity div.user-name {
+    color: #222222;
+}
+
+#sidebar > ul.side-nav > li > a font,
+#sidebar > ul.side-nav > li > ul > li > a,
+#sidebar > ul.side-nav > li > ul > li > a i,
+.table-striped tbody > tr > td,
+.table-striped tbody > tr > th,
+.table-striped thead > tr > td,
+.table-striped thead > tr > th,
+.table-striped tfoot > tr > td,
+.table-striped tfoot > tr > th,
+.table th,
+.table td,
+.checkbox_text,
+.popover-content,
+.paymark,
+div#navigator .dropdown-menu > li > a,
+.usermenu div a {
+    color: #222222 !important;
+}
+
+.update_button {
+    background: linear-gradient(135deg, #222222, #ffff00 52%, #d6d600);
+    color: #222222;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18), 0 0 18px rgba(255, 255, 0, 0.2);
+}
+
+.update_button:hover,
+.update_button:active {
+    background: linear-gradient(135deg, #111111, #f2f200 52%, #caca00);
+    color: #222222;
+}
+
+.plugintable,
+.modal,
+.modal-footer,
+.modal-header,
+#smis-login .modal-footer,
+#smis-login .modal-header,
+#smis-login,
+#smis-login .modal-body,
+#smis-login .modal-body-form,
+.menu-item .dropdown-menu,
+#navigator .navbar .navbar-inner,
+.smis #smis_window_wrapper,
+#sidebar,
+.i_container > .smis_sidebar,
+body,
+#body,
+body #ring-body {
+    background: #ffffff !important;
+    color: #222222 !important;
+}
+
+.smis #navigator {
+    background: linear-gradient(90deg, #ffffff, #f7f7f7 40%, #ededed) !important;
+}
+
+#navigator .navbar .navbar-inner {
+    border-bottom: 1px solid rgba(34, 34, 34, 0.14);
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.08);
+}
+
+.nav > li > a:hover,
+.nav > li > a:focus,
+.navbar-inverse .nav li.dropdown.open > .dropdown-toggle,
+.navbar-inverse .nav li.dropdown.active > .dropdown-toggle,
+.navbar-inverse .nav li.dropdown.open.active > .dropdown-toggle,
+.navbar-inverse .nav li.dropdown.open > .dropdown-toggle *,
+.navbar-inverse .nav li.dropdown.active > .dropdown-toggle *,
+.navbar-inverse .nav li.dropdown.open.active > .dropdown-toggle *,
+.item_pagination a:hover,
+#sidebar > ul.side-nav > li > a.collapsed:hover,
+#sidebar > ul.side-nav > li > ul > li:hover,
+#navigator > div > div > div > ul > li > a:hover,
+.brand:hover {
+    background-color: rgba(255, 255, 0, 0.2) !important;
+    color: #222222 !important;
+}
+
+.tabs-potrait .nav-tabs > .active > a,
+.tabs-potrait .nav-tabs > .active > a:hover,
+.tabs-potrait .nav-tabs > .active > a:focus {
+    border-bottom-color: #ffff00 !important;
+    background-color: rgba(255, 255, 0, 0.18) !important;
+    color: #222222 !important;
+}
+
+.tabs-right .nav-tabs > .active > a,
+.tabs-right .nav-tabs > .active > a:hover,
+.tabs-right .nav-tabs > .active > a:focus,
+.tabs-left .nav-tabs > .active > a,
+.tabs-left .nav-tabs > .active > a:hover,
+.tabs-left .nav-tabs > .active > a:focus {
+    border-left-color: #222222 !important;
+    border-right-color: #222222 !important;
+}
+
+#sidebar > ul.side-nav > li > a {
+    color: #222222 !important;
+    background: linear-gradient(135deg, rgba(255, 255, 0, 0.16), rgba(34, 34, 34, 0.04)) !important;
+}
+
+#sidebar > ul.side-nav > li > ul {
+    background: linear-gradient(180deg, #ffffff, #f6f6f6) !important;
+}
+
+#sidebar > ul.side-nav > li > a.collapsed {
+    background-color: #ffffff !important;
+}
+
+#smis_notification {
+    background: linear-gradient(90deg, #222222, #ffff00) !important;
+    color: #222222 !important;
+}
+
+table.table-condensed tbody tr:hover,
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus,
+.dropdown-menu > .active > a,
+.dropdown-menu > .active > a:hover,
+.dropdown-menu > .active > a:focus,
+.dropdown-menu > li.active > a,
+.dropdown-menu > li.active > a:hover,
+.dropdown-menu > li.active > a:focus,
+.dropdown-menu > li > a.active,
+.dropdown-menu > li > a.active:hover,
+.dropdown-menu > li > a.active:focus {
+    background-color: rgba(255, 255, 0, 0.16) !important;
+    background-image: none !important;
+    color: #222222 !important;
+}
+
+.dropdown-menu > .active > a *,
+.dropdown-menu > .active > a:hover *,
+.dropdown-menu > .active > a:focus *,
+.dropdown-menu > li.active > a *,
+.dropdown-menu > li.active > a:hover *,
+.dropdown-menu > li.active > a:focus *,
+.dropdown-menu > li > a.active *,
+.dropdown-menu > li > a.active:hover *,
+.dropdown-menu > li > a.active:focus * {
+    color: #222222 !important;
+}
+
+li#frontpage__frontpage,
+li#frontpage__frontpage:hover,
+li#frontpage__frontpage:focus,
+li#frontpage__frontpage.active,
+li#frontpage__frontpage.open {
+    color: #222222 !important;
+}
+
+li#frontpage__frontpage > a.page.frontpage,
+li#frontpage__frontpage > a.page.frontpage:hover,
+li#frontpage__frontpage > a.page.frontpage:focus,
+li#frontpage__frontpage > a.page.frontpage:active,
+li#frontpage__frontpage.active > a.page.frontpage,
+li#frontpage__frontpage.open > a.page.frontpage {
+    color: #222222 !important;
+    background-color: rgba(255, 255, 0, 0.16) !important;
+    background-image: none !important;
+}
+
+li#frontpage__frontpage > a.page.frontpage *,
+li#frontpage__frontpage > a.page.frontpage:hover *,
+li#frontpage__frontpage > a.page.frontpage:focus *,
+li#frontpage__frontpage > a.page.frontpage:active *,
+li#frontpage__frontpage.active > a.page.frontpage *,
+li#frontpage__frontpage.open > a.page.frontpage * {
+    color: #222222 !important;
+    fill: #222222 !important;
+}
+
+.dropdown-menu,
+.i_container > .smis_sidebar.menu-hide #sidebar > ul.side-nav > li > ul,
+.usermenu {
+    background: #ffffff !important;
+}
+
+.slider-handle,
+.label-success,
+.badge-success,
+.item_pagination a {
+    background: linear-gradient(135deg, #222222, #ffff00 55%, #d6d600) !important;
+    color: #222222 !important;
+}
+
+.well,
+.loading,
+.table-condensed tr:nth-child(2n) td,
+.table-condensed tr:nth-child(odd) td {
+    background: transparent !important;
+}
+
+.fcontainer_label {
+    margin-top: 30px;
+    border-top: 1px solid #d9d9d9;
+    border-bottom: 1px solid #ffff00;
+    background: linear-gradient(180deg, rgba(255, 255, 0, 0.12), rgba(255, 255, 255, 0.98));
+    color: #222222;
+}
+
+caption {
+    border-bottom: 1px solid #d9d9d9;
+    color: #222222;
+}
+
+#cover {
+    background: no-repeat scroll center center rgba(255, 255, 255, 0.96) !important;
+}
+
+.lds-dual-ring::after {
+    border-color: #222222 transparent #ffff00 transparent !important;
+}
+
+input[type=text],
+input[type=tel],
+input[type=password],
+select,
+textarea,
+#user_identity #search_menu_box {
+    border-bottom: 1px solid #222222 !important;
+    background-color: rgba(255, 255, 255, 0.96) !important;
+    color: #222222 !important;
+}
+
+input[type=text]:focus,
+input[type=tel]:focus,
+input[type=password]:focus,
+select:focus,
+textarea:focus {
+    border-bottom: 2px solid #ffff00;
+    box-shadow: 0 8px 24px rgba(34, 34, 34, 0.08) !important;
+}
+
+input[type=text]::placeholder,
+input[type=tel]::placeholder,
+input[type=password]::placeholder,
+textarea::placeholder {
+    color: rgba(34, 34, 34, 0.5) !important;
+}
+
+option {
+    background: #ffffff;
+    color: #222222;
+}
+
+option:hover {
+    background: #ffff00;
+    color: #222222;
+}
+
+.alert-info {
+    color: #222222 !important;
+    background-color: #fffde6 !important;
+    border-color: #ffff00 !important;
+}
+
+.alert-info h4 {
+    color: #222222;
+}
+
+.navbar-inverse .nav li.dropdown > .dropdown-toggle .caret {
+    border-bottom-color: #222222 !important;
+    border-top-color: #222222 !important;
+}
+
+.smis_sidebar {
+    border-left: 1px solid rgba(34, 34, 34, 0.1) !important;
+    border-right: 1px solid rgba(34, 34, 34, 0.1) !important;
+}
+
+.i_container > .smis_sidebar.menu-hide #sidebar > ul.side-nav > li {
+    border-bottom: 1px solid rgba(34, 34, 34, 0.08);
+}
+
+.usermenu div {
+    border-bottom: 1px solid rgba(34, 34, 34, 0.08);
+}
+
+.input-append .fa-plus::before,
+.fa-check,
+#password strong {
+    color: #222222;
+}

@@ -1,0 +1,130 @@
+<div class='fp-item tiny'>
+    <div class='one-step preguide' >
+        <div class='image'> 
+            <img style="font-size:2em;display: {{photo-display}};
+            border-left: solid 3px black;
+            border-right: solid 3px black;
+            border-top: solid 3px black;" src='smis-upload/{{photo}}' />
+            <div id="nameitem" style="display: {{text-display}};">
+                <div id="wrapping">{{text-image}}</div>
+            </div>
+
+        </div>
+        <div class='description'>
+            <h5>
+                {{#l-description}} <span> {{description}}</span> {{l-description#}}
+            </h5>
+        </div>
+        <div class="button-component">
+            <div class='menuman-white menuman-big  menuman-round' onClick='frontpage.cancel_item()' > <a href='#'  >Back</a> </div>
+            <div onclick="frontpage.next_variant()" class="non-hide menuman-blue menuman-big menuman-round"> <a href="#">I Want This</a> </div>
+        </div>
+    </div>
+
+    <div class='variant one-step'  data-voice="{{variant-voice}}" >
+        <h3 class='clear'>Pick the Variant</h3>
+        <div class="button-component">
+            <div id="variant-back" onclick="frontpage.cancel_warning()" class="menuman-blue kiosk-top-left menuman-big  menuman-round"> 
+                <a href="#" > <i class="fa fa-arrow-left"></i> Back</a>
+            </div>
+        </div>
+
+
+        <select style="" data-id-item="{{id_item}}" data-id-cart="{{id_cart}}" empty="" type="select" dv="" onchange="frontpage.loadModifier(this)" class=" hide" id="id_variant" name="">
+            <option data-type="value" data-if="1" data-selected="" data-number="0" selected="selected" value="">   </option>
+            {{#variant-list}}
+            <option data-price="{{variant_price}}" data-exclude="{{modifier_group_exclude}}" data-id="{{id_variant}}" data-name="{{variant_name}}" data-type="value" data-if="0" data-selected="" data-number="{{variant_number}}" value="{{id_variant}}">{{variant_name}}</option>
+            {{variant-list#}}
+        </select>
+
+        <div class="purpose-checkbox-wrapper {{minified}} " >
+            {{#variant-list}}
+            <div class="check-container">
+                <div class="checkbox-square checkbox radio-id_variant purpose-checkbox-input  " data-target="#id_variant" onclick="checkedgrupclick(this,0,0 )" data-value="{{id_variant}}">
+                    <input type="checkbox">
+                    <label class="square"></label>
+                    <div class="label-name tcenter">{{variant_name}} 
+                        <div class="v-description">{{variant_description}}</div>
+                    </div>
+                    <div class="label-desc tcenter">{{variant_price_currency}}</div>
+                </div>
+            </div>
+            {{variant-list#}}
+        </div>
+
+            
+        </div>
+
+    <div id='mod_container'></div>    
+
+    <div class='one-step hide latest-step'  data-voice="bt-note">
+
+        <div class="half-container">     
+            <div class="half">
+                <div>
+                    <h3 class='clear'>Add a Notes</h3>
+                    <textarea id='frontpage_note' >{{noted}}</textarea>
+                </div>
+            </div>
+
+            <div class="half">
+                <div class='add-component'>
+                    <div class='minus'><a href='#' onClick='frontpage.minus()' ><i class='fa fa-minus'></i></a></div>
+                    <div class='qty'><input type='text' id='frontpage_qty' value='{{quantity}}'></div>
+                    <div class='plus'><a href='#' onClick='frontpage.plus()' ><i class='fa fa-plus'></i></a></div>
+                </div>
+
+                <div class="ls-item-name">{{item_name}}</div>
+                
+                <div class='variant-description'>
+                    <div class="third-container">
+                        <div id="ls-variant-name"><span id="var-name"></span></div>
+                        <div  id="ls-variant-price" ></div>
+                    </div>
+                </div>
+
+                <div class='modifier-description'>
+                    <div>
+                        <div class="ls-modifier-title">Salad</div>
+                        <div class="ls-modifier-name third-container">
+                            <div class="ls-sub-mod-name"> - Onion</div>
+                            <div class="ls-sub-mod-price">$1</div>
+                        </div>
+                        <div class="ls-modifier-name third-container">
+                            <div class="ls-sub-mod-name"> - Lectue</div>
+                            <div class="ls-sub-mod-price">$1</div>
+                        </div>
+                        <div class="ls-modifier-name third-container">
+                            <div class="ls-sub-mod-name"> - Cucumber</div>
+                            <div class="ls-sub-mod-price">$1</div>
+                        </div>
+                        <div class="ls-modifier-name third-container">
+                            <div class="ls-sub-mod-name"> - Pickle</div>
+                            <div class="ls-sub-mod-price">$1</div>
+                        </div>
+                        <div class="ls-modifier-price" >$12 </div>    
+                    </div>
+                </div>
+
+                <div class="total-description third-container">
+                    <div>Total Price  </div>
+                    <div id="ls-total-price"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class='button-component'>
+            <div onClick='frontpage.prev_modifier()' class='menuman-white menuman-big  menuman-round' > <a href='#'  >Previous</a> </div>
+            <div onClick="frontpage.add_to_cart('{{is_cart}}')" class='menuman-blue menuman-big menuman-round' > <a href='#'   >Add To Cart</a> </div>
+        </div>
+    
+        <input type='hidden' id='frontpage_id_variant' value='{{current_variant}}'>
+        <input type='hidden' id='frontpage_id_cart' value='{{id_cart}}'>
+        <input type='hidden' id='frontpage_id_item' value='{{id_item}}'>
+        <input type='hidden' id='frontpage_name' value='{{item_name}}'>
+        <input type='hidden' id='frontpage_price' value='{{item_price}}'>
+        <input type='hidden' id='frontpage_picture' value='{{photo}}'>
+        <!--<input type='hidden' id='frontpage_qty_id' value='".$item->photo."'>";-->
+    </div>
+</div>
+

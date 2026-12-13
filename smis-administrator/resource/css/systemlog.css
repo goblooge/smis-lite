@@ -1,0 +1,351 @@
+.systemlog-workspace{
+    color:#17314c;
+    padding:24px 30px 36px;
+}
+
+.systemlog-hero{
+    align-items:center;
+    background:linear-gradient(135deg,#fff 0%,#f3f8fd 100%);
+    border:1px solid #d6e5f3;
+    border-left:5px solid #2476b6;
+    box-shadow:0 14px 34px rgba(31,51,73,.08);
+    display:flex;
+    gap:24px;
+    justify-content:space-between;
+    margin-bottom:18px;
+    padding:22px 26px;
+}
+
+.systemlog-eyebrow{
+    align-items:center;
+    color:#2476b6;
+    display:inline-flex;
+    font-size:12px;
+    font-weight:800;
+    gap:7px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+}
+
+.systemlog-hero h2{
+    color:#102d4a;
+    font-size:28px;
+    line-height:1.15;
+    margin:8px 0;
+}
+
+.systemlog-hero p{
+    color:#58748f;
+    line-height:1.5;
+    margin:0;
+    max-width:850px;
+}
+
+.systemlog-hero-mark{
+    background:#fff;
+    border:1px solid #dce9f5;
+    box-shadow:0 10px 24px rgba(31,51,73,.08);
+    min-width:160px;
+    padding:16px;
+    text-align:center;
+}
+
+.systemlog-hero-mark i{
+    color:#2476b6;
+    display:block;
+    font-size:28px;
+    margin-bottom:7px;
+}
+
+.systemlog-hero-mark strong{
+    display:block;
+    font-size:17px;
+}
+
+.systemlog-hero-mark span{
+    color:#6b8299;
+    display:block;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:.08em;
+    margin-top:3px;
+    text-transform:uppercase;
+}
+
+.systemlog-card{
+    background:#fff;
+    border:1px solid #d6e5f3;
+    box-shadow:0 10px 24px rgba(31,51,73,.05);
+    margin-bottom:18px;
+    min-width:0;
+    overflow:hidden;
+}
+
+.systemlog-card-head{
+    align-items:flex-start;
+    background:#f7fbff;
+    border-bottom:1px solid #e2edf7;
+    display:flex;
+    gap:12px;
+    justify-content:space-between;
+    padding:14px 18px;
+}
+
+.systemlog-card-head span{
+    color:#143251;
+    font-size:15px;
+    font-weight:800;
+}
+
+.systemlog-card-head span i{
+    color:#2476b6;
+    margin-right:6px;
+}
+
+.systemlog-card-head small{
+    color:#6e879f;
+    font-weight:700;
+    max-width:460px;
+    text-align:right;
+}
+
+.systemlog-filter-card form,
+.systemlog-filter-card .smis_form{
+    box-sizing:border-box;
+    clear:both;
+    display:grid;
+    gap:14px 20px;
+    grid-template-columns:repeat(3, minmax(220px, 1fr));
+    margin:0;
+    padding:18px;
+}
+
+.systemlog-filter-card:after,
+.systemlog-filter-card form:after,
+.systemlog-filter-card .smis_form:after{
+    clear:both;
+    content:"";
+    display:block;
+}
+
+.systemlog-filter-card form > div,
+.systemlog-filter-card .smis_form > div{
+    align-items:center;
+    box-sizing:border-box;
+    display:flex;
+    float:none !important;
+    gap:10px;
+    margin:0 !important;
+    min-width:0;
+    width:auto !important;
+}
+
+.systemlog-filter-card label{
+    color:#31516f;
+    flex:0 0 80px;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+}
+
+.systemlog-filter-card input,
+.systemlog-filter-card select,
+.systemlog-table-card input,
+.systemlog-table-card select{
+    border:1px solid #cad8e8;
+    /*border-radius:6px;*/
+    box-sizing:border-box;
+    flex:1 1 auto;
+    /*min-height:34px;*/
+    min-width:0;
+}
+
+.systemlog-filter-card input,
+.systemlog-filter-card select{
+    width:100%;
+}
+
+.systemlog-filter-card input:focus,
+.systemlog-filter-card select:focus,
+.systemlog-table-card input:focus,
+.systemlog-table-card select:focus{
+    border-color:#2476b6;
+    box-shadow:0 0 0 3px rgba(36,118,182,.12);
+    outline:none;
+}
+
+.systemlog-filter-card .btn,
+.systemlog-table-card .btn{
+    /*border-radius:6px;*/
+    font-weight:700;
+}
+
+.systemlog-filter-card .btn-group,
+.systemlog-filter-card .button-group{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.systemlog-table-card{
+    overflow:hidden;
+}
+
+.systemlog-table-card{
+    clear:both;
+}
+
+.systemlog-table-card .systemlog,
+.systemlog-table-card table{
+    table-layout:auto;
+    width:100%;
+}
+
+.systemlog-table-card > table,
+.systemlog-table-card .table{
+    margin:0;
+}
+
+.systemlog-table-card th{
+    background:#f7fbff;
+    color:#1765a2;
+    font-size:12px;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+}
+
+.systemlog-table-card td,
+.systemlog-table-card th{
+    border-color:#dbe8f4;
+    vertical-align:middle;
+}
+
+.systemlog-table-card tr:hover td{
+    background:#f8fbff;
+}
+
+.systemlog-user-cell{
+    align-items:center;
+    display:flex;
+    gap:8px;
+    min-width:180px;
+}
+
+.systemlog-user-cell i{
+    align-items:center;
+    background:#eef6fd;
+    color:#2476b6;
+    display:inline-flex;
+    height:26px;
+    justify-content:center;
+    width:26px;
+}
+
+.systemlog-user-cell span{
+    color:#213b55;
+    font-weight:700;
+}
+
+.systemlog-ip-badge{
+    background:#eef2f7;
+    color:#31516f;
+    display:inline-block;
+    font-family:monospace;
+    padding:5px 8px;
+}
+
+.systemlog-time-cell{
+    color:#213b55;
+    font-weight:700;
+    white-space:nowrap;
+}
+
+.systemlog-runtime-cell{
+    display:flex;
+    flex-direction:column;
+    gap:3px;
+    min-width:190px;
+}
+
+.systemlog-runtime-cell b{
+    color:#102d4a;
+}
+
+.systemlog-runtime-cell small{
+    color:#6b8299;
+    font-weight:700;
+}
+
+.systemlog-chip{
+    border-radius:4px;
+    display:inline-block;
+    font-size:11px;
+    font-weight:800;
+    line-height:1;
+    padding:5px 7px;
+    text-transform:none;
+}
+
+.systemlog-chip-dark{
+    background:#263746;
+    color:#fff;
+}
+
+.systemlog-chip-muted{
+    background:#93a1ae;
+    color:#fff;
+}
+
+.systemlog-chip-warning{
+    background:#f59e0b;
+    color:#fff;
+}
+
+.systemlog-chip-query{
+    background:#f59e0b;
+    color:#fff;
+}
+
+.systemlog-chip-danger{
+    background:#dc4b4b;
+    color:#fff;
+}
+
+.systemlog-service-count{
+    align-items:center;
+    background:#243447;
+    color:#fff;
+    display:inline-flex;
+    font-size:12px;
+    font-weight:800;
+    gap:5px;
+    padding:5px 8px;
+}
+
+@media(max-width:960px){
+    .systemlog-workspace{
+        padding:16px;
+    }
+
+    .systemlog-hero{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .systemlog-card-head{
+        display:block;
+    }
+
+    .systemlog-card-head small{
+        display:block;
+        margin-top:6px;
+        max-width:none;
+        text-align:left;
+    }
+
+    .systemlog-filter-card form,
+    .systemlog-filter-card .smis_form{
+        grid-template-columns:1fr;
+    }
+}

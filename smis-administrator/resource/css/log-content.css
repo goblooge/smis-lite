@@ -1,0 +1,299 @@
+.adm-log-workspace{
+    color:#17314c;
+    padding:24px 30px 36px;
+}
+
+.adm-log-hero{
+    align-items:center;
+    background:linear-gradient(135deg,#fff 0%,#f3f8fd 100%);
+    border:1px solid #d6e5f3;
+    border-left:5px solid #2476b6;
+    box-shadow:0 14px 34px rgba(31,51,73,.08);
+    display:flex;
+    gap:22px;
+    justify-content:space-between;
+    margin-bottom:18px;
+    padding:20px 24px;
+}
+
+.adm-log-eyebrow{
+    align-items:center;
+    color:#2476b6;
+    display:inline-flex;
+    font-size:12px;
+    font-weight:800;
+    gap:7px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+}
+
+.adm-log-hero h2{
+    color:#102d4a;
+    font-size:26px;
+    line-height:1.15;
+    margin:7px 0;
+}
+
+.adm-log-hero p{
+    color:#58748f;
+    line-height:1.5;
+    margin:0;
+    max-width:850px;
+}
+
+.adm-log-badge{
+    background:#fff;
+    border:1px solid #dce9f5;
+    box-shadow:0 10px 24px rgba(31,51,73,.08);
+    min-width:145px;
+    padding:14px;
+    text-align:center;
+}
+
+.adm-log-badge i{
+    color:#2476b6;
+    display:block;
+    font-size:26px;
+    margin-bottom:7px;
+}
+
+.adm-log-badge strong{
+    display:block;
+    font-size:16px;
+}
+
+.adm-log-badge span{
+    color:#6b8299;
+    display:block;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:.08em;
+    margin-top:3px;
+    text-transform:uppercase;
+}
+
+.adm-log-card{
+    background:#fff;
+    border:1px solid #d6e5f3;
+    box-shadow:0 10px 24px rgba(31,51,73,.05);
+    margin-bottom:18px;
+    min-width:0;
+    overflow:hidden;
+}
+
+.adm-log-card-head{
+    align-items:flex-start;
+    background:#f7fbff;
+    border-bottom:1px solid #e2edf7;
+    display:flex;
+    gap:12px;
+    justify-content:space-between;
+    padding:14px 18px;
+}
+
+.adm-log-card-head span{
+    color:#143251;
+    font-size:15px;
+    font-weight:800;
+}
+
+.adm-log-card-head span i{
+    color:#2476b6;
+    margin-right:6px;
+}
+
+.adm-log-card-head small{
+    color:#6e879f;
+    font-weight:700;
+    max-width:460px;
+    text-align:right;
+}
+
+.adm-log-card form,
+.adm-log-card .smis_form{
+    margin:0;
+    padding:18px;
+}
+
+.adm-log-filter-card form,
+.adm-log-filter-card .smis_form{
+    align-items:end;
+    clear:both;
+    display:grid;
+    gap:14px 18px;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    margin:0;
+    padding:18px;
+}
+
+.adm-log-filter-card form > div,
+.adm-log-filter-card .smis_form > div{
+    align-items:center;
+    box-sizing:border-box;
+    display:flex;
+    float:none !important;
+    gap:10px;
+    margin:0 !important;
+    min-width:0;
+    width:100% !important;
+}
+
+.adm-log-filter-card form > div:empty,
+.adm-log-filter-card .smis_form > div:empty{
+    display:none;
+}
+
+.adm-log-filter-card label{
+    flex:0 0 88px;
+    margin:0;
+    text-align:right;
+}
+
+.adm-log-filter-card input,
+.adm-log-filter-card select,
+.adm-log-filter-card textarea{
+    flex:1 1 auto;
+    min-width:0;
+    width:100%;
+}
+
+.adm-log-filter-card .btn,
+.adm-log-filter-card button{
+    flex:0 0 auto;
+}
+
+.adm-log-filter-card .smis_form > div:last-child,
+.adm-log-filter-card form > div:last-child{
+    justify-content:flex-start;
+}
+
+.adm-log-filter-card .input-group{
+    display:flex;
+    width:100%;
+}
+
+.adm-log-filter-card .input-group input{
+    flex:1 1 auto;
+}
+
+.adm-log-filter-card .input-group .btn,
+.adm-log-filter-card .input-group button{
+    border-radius:0 6px 6px 0;
+}
+
+.adm-log-table-card{
+    padding:0 0 12px;
+}
+
+.adm-log-card label{
+    color:#31516f;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+}
+
+.adm-log-card input,
+.adm-log-card select,
+.adm-log-card textarea{
+    border:1px solid #cad8e8;
+    /*border-radius:6px;*/
+    box-sizing:border-box;
+    /*min-height:34px;*/
+}
+
+.adm-log-card input:focus,
+.adm-log-card select:focus,
+.adm-log-card textarea:focus{
+    border-color:#2476b6;
+    box-shadow:0 0 0 3px rgba(36,118,182,.12);
+    outline:none;
+}
+
+.adm-log-card .btn{
+    /*border-radius:6px;*/
+    font-weight:700;
+}
+
+.adm-log-table-card{
+    clear:both;
+    overflow:hidden;
+}
+
+.adm-log-table-card:after{
+    clear:both;
+    content:"";
+    display:block;
+}
+
+.adm-log-table-card table{
+    table-layout:auto;
+    width:100%;
+}
+
+.adm-log-table-card > table,
+.adm-log-table-card .table{
+    margin:0;
+}
+
+.adm-log-table-card th{
+    background:#f7fbff;
+    color:#1765a2;
+    font-size:12px;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+}
+
+.adm-log-table-card td,
+.adm-log-table-card th{
+    border-color:#dbe8f4;
+    vertical-align:middle;
+}
+
+.adm-log-table-card tr:hover td{
+    background:#f8fbff;
+}
+
+.adm-log-results{
+    display:grid;
+    gap:18px;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+}
+
+.adm-log-output{
+    background:#fbfdff;
+    border:1px solid #cad8e8;
+    box-sizing:border-box;
+    color:#1f2937;
+    font-family:monospace;
+    min-height:300px;
+    padding:12px;
+    resize:vertical;
+    width:100%;
+}
+
+@media(max-width:960px){
+    .adm-log-workspace{
+        padding:16px;
+    }
+
+    .adm-log-hero{
+        align-items:flex-start;
+        flex-direction:column;
+    }
+
+    .adm-log-results{
+        grid-template-columns:1fr;
+    }
+
+    .adm-log-card-head{
+        display:block;
+    }
+
+    .adm-log-card-head small{
+        display:block;
+        margin-top:6px;
+        max-width:none;
+        text-align:left;
+    }
+}

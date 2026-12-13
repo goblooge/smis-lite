@@ -1,0 +1,5 @@
+@media screen and (max-width: 375px) { 
+    .cart-footer { height: 130px !important; }
+    .resume { z-index: 10000; bottom: 0px; width: 100%; text-align: center; right: 0px; }
+    .fp-item { margin-bottom: 100px; }
+  }

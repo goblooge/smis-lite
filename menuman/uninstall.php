@@ -1,0 +1,1 @@
+<?php /**do uninstall stuff here**/ 

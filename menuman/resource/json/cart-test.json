@@ -1,0 +1,67 @@
+{
+    "cart": {
+        "detail": []
+    },
+    "total": 71,
+    "detail": {
+        "07d87bb86d6e7460f39172d6efbe7b9b": {
+            "id": "80",
+            "id_cart": "07d87bb86d6e7460f39172d6efbe7b9b",
+            "id_variant": "109",
+            "name_variant": "12\"",
+            "name": "mergherita",
+            "base_price": "6.5",
+            "price": 6.5,
+            "total": 26,
+            "qty": "4",
+            "photo": "e1537cf912c9b99c9a841710fdf99330_25455226_pizza.jpg",
+            "modifier": [
+                {
+                    "id": "34",
+                    "group_id": "12",
+                    "name": "cheese",
+                    "price": "0",
+                    "modqty": 1
+                },
+                {
+                    "id": "44",
+                    "group_id": "6",
+                    "name": "Carrot Slice",
+                    "price": "0",
+                    "modqty": 1
+                }
+            ],
+            "note": ""
+        },
+        "fd432a2660a64c68881e6dd1d7182210": {
+            "id": "80",
+            "id_cart": "fd432a2660a64c68881e6dd1d7182210",
+            "id_variant": "110",
+            "name_variant": "14\"",
+            "name": "mergherita",
+            "base_price": "7",
+            "price": 15,
+            "total": 45,
+            "qty": "3",
+            "photo": "e1537cf912c9b99c9a841710fdf99330_25455226_pizza.jpg",
+            "modifier": [
+                {
+                    "id": "34",
+                    "group_id": "12",
+                    "name": "cheese",
+                    "price": "0",
+                    "modqty": 1
+                },
+                {
+                    "id": "13",
+                    "group_id": "4",
+                    "name": "Chilli",
+                    "price": "8",
+                    "modqty": 1
+                }
+            ],
+            "note": ""
+        }
+    },
+    "additional_cost": 0
+}

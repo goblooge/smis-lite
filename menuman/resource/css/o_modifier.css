@@ -1,0 +1,16 @@
+table#table_o_modifier{
+    width: 1000px !important;
+    margin:0 auto;
+}
+
+table#table_o_modifier tr{
+    width: 1000px !important;
+}
+
+table#table_o_modifier tr td{
+    width: 250px !important;
+}
+
+table#table_o_modifier #o_modifier_kriteria{
+    max-width: 150px !important;
+}

@@ -1,0 +1,23 @@
+#frontpage{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background:white ;
+}
+
+.form-container {
+    background: white;
+    margin: 30px auto;
+    width: 400px;
+}
+.f-banner{
+    text-align: center;
+    background: white;
+}
+
+.f-banner img{
+    margin-top: 20px;
+    height: 100px;
+}

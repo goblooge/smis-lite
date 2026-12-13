@@ -1,0 +1,60 @@
+div#spacer{
+    display:none;
+}
+
+#sidebar{
+    top:0 !important;
+    width: auto !important;
+    z-index:1;
+    
+}
+
+.i_container > .smis_sidebar{
+   width: 80px;
+}
+
+.side-nav>li>a>i{
+    font-size:30px;
+    margin-right:20px;
+}
+
+
+#sidebar>ul.side-nav>li>a.collapsed{
+    width:60px;
+}
+
+#sidebar>ul.side-nav>li>a.collapsed>font{
+    display:none;
+}
+#sidebar>ul.side-nav>li>a{
+    width:360px;
+}
+#sidebar>ul.side-nav>li>a>font{
+    display:inline-block;
+    margin-left: 20px;
+    font-size: 18px;
+    border-bottom: solid 1px #f2f2f263;
+}
+
+.i_container > .smis_sidebar{
+    background:none !important;
+}
+
+.smis_sidebar{
+    border:none !important;
+}
+
+#sidebar>ul.side-nav>li>ul.collapse{
+    width:0;    
+}
+
+#sidebar>ul.side-nav>li>ul.in{
+   width:auto;
+}
+
+#sidebar>ul.side-nav>li>ul{    
+    position: absolute;
+    left:81px;
+    height:auto;
+    padding-bottom:20px;
+}

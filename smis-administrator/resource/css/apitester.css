@@ -1,0 +1,249 @@
+.adm-apitester-workspace{
+    box-sizing:border-box;
+    max-width:100%;
+    overflow:hidden;
+    width:100%;
+}
+
+.adm-apitester-workspace .adm-log-hero{
+    margin-bottom:18px;
+}
+
+.adm-apitester-form{
+    overflow:hidden;
+}
+
+.adm-apitester-workspace .adm-log-card{
+    box-sizing:border-box;
+    max-width:100%;
+}
+
+.adm-apitester-form .adm-log-card-head small{
+    max-width:520px;
+}
+
+.apitester-form-grid{
+    box-sizing:border-box;
+    display:grid;
+    gap:18px 24px;
+    grid-template-columns:repeat(12, minmax(0, 1fr));
+    padding:22px 24px;
+    width:100%;
+}
+
+.apitester-field{
+    align-items:center;
+    box-sizing:border-box;
+    display:grid;
+    gap:10px;
+    grid-template-columns:120px minmax(0, 1fr);
+    min-width:0;
+}
+
+.apitester-auth-field{
+    grid-column:1 / span 3;
+}
+
+.apitester-user-field{
+    grid-column:4 / span 4;
+}
+
+.apitester-device-field{
+    grid-column:8 / span 5;
+}
+
+.apitester-service-field{
+    grid-column:1 / span 6;
+}
+
+.apitester-method-field{
+    grid-column:7 / span 6;
+}
+
+.apitester-param-field{
+    align-items:start;
+    grid-column:1 / -1;
+    grid-template-columns:120px minmax(0, 1fr);
+}
+
+.apitester-actions{
+    grid-column:1 / -1;
+    padding-left:130px;
+}
+
+.apitester-field > label,
+.apitester-param-field > label{
+    color:#1765a2;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:.04em;
+    line-height:1.2;
+    margin:0;
+    text-align:right;
+    text-transform:uppercase;
+}
+
+.apitester-checkline{
+    align-items:center;
+    color:#17314c !important;
+    display:inline-flex;
+    font-size:13px !important;
+    font-weight:800 !important;
+    gap:8px;
+    letter-spacing:0 !important;
+    margin:0;
+    text-align:left !important;
+    text-transform:none !important;
+}
+
+.apitester-checkline input{
+    flex:0 0 auto;
+    margin:0;
+    min-height:0;
+    width:auto;
+}
+
+.apitester-field input,
+.apitester-field select,
+.apitester-field textarea{
+    box-sizing:border-box;
+    margin:0;
+    min-width:0;
+    width:100%;
+}
+
+.apitester-input-action{
+    align-items:stretch;
+    display:flex;
+    min-width:0;
+    width:100%;
+}
+
+.apitester-input-action input{
+    border-radius:6px 0 0 6px;
+    flex:1 1 auto;
+}
+
+.apitester-input-action .btn{
+    border-radius:0 6px 6px 0;
+    flex:0 0 42px;
+    min-width:42px;
+}
+
+.apitester-param-row{
+    display:grid;
+    gap:16px;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    min-width:0;
+    width:100%;
+}
+
+.apitester-param-panel{
+    background:#fbfdff;
+    border:1px solid #d9e2ef;
+    border-radius:8px;
+    box-sizing:border-box;
+    min-height:128px;
+    min-width:0;
+    padding:14px;
+    width:100%;
+}
+
+.apitester-param-title{
+    color:#143251;
+    font-size:14px;
+    font-weight:800;
+    margin:0 0 12px;
+}
+
+.apitester-param-item{
+    align-items:center;
+    display:grid;
+    gap:7px;
+    grid-template-columns:minmax(0, 1fr) minmax(0, 1.25fr) 34px;
+    margin-bottom:8px;
+}
+
+.apitester-param-item input{
+    margin:0;
+    width:100%;
+}
+
+.apitester-param-remove{
+    border-radius:6px;
+    height:32px;
+    line-height:1;
+    padding:0;
+    text-align:center;
+    width:32px;
+}
+
+.apitester-json-cache{
+    display:none !important;
+}
+
+.adm-apitester-workspace .adm-log-results{
+    align-items:stretch;
+    display:grid;
+    gap:18px;
+    grid-template-columns:1fr 1fr;
+}
+
+.adm-apitester-workspace .adm-log-output{
+    box-sizing:border-box;
+    font-family:Menlo, Monaco, Consolas, "Courier New", monospace;
+    height:360px;
+    margin:0;
+    min-height:280px;
+    padding:14px;
+    resize:vertical;
+    width:100%;
+}
+
+.adm-apitester-workspace #apitester_request_container,
+.adm-apitester-workspace #apitester_response_container{
+    padding:14px;
+}
+
+@media(max-width:1200px){
+    .apitester-auth-field{
+        grid-column:1 / -1;
+    }
+
+    .apitester-user-field,
+    .apitester-service-field{
+        grid-column:1 / span 6;
+    }
+
+    .apitester-device-field,
+    .apitester-method-field{
+        grid-column:7 / span 6;
+    }
+
+    .apitester-param-row{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:900px){
+    .apitester-form-grid,
+    .apitester-param-row,
+    .adm-apitester-workspace .adm-log-results{
+        grid-template-columns:1fr;
+    }
+
+    .apitester-field,
+    .apitester-param-field{
+        grid-column:1 / -1;
+        grid-template-columns:1fr;
+    }
+
+    .apitester-field > label,
+    .apitester-param-field > label{
+        text-align:left;
+    }
+
+    .apitester-actions{
+        padding-left:0;
+    }
+}

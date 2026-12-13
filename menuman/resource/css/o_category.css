@@ -1,0 +1,16 @@
+table#table_o_category{
+    width: 1000px !important;
+    margin:0 auto;
+}
+
+table#table_o_category tr{
+    width: 1000px !important;
+}
+
+table#table_o_category tr td{
+    width: 250px !important;
+}
+
+table#table_o_category #o_category_kriteria{
+    max-width: 150px !important;
+}

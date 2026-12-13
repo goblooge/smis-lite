@@ -1,0 +1,31 @@
+<?php
+	global $NAVIGATOR;
+	global $db;
+	$mr = new Menu ("fa fa-store");
+	$mr->addProperty ( "title", "Menu Manager" );
+	$mr->addProperty ( "name", "Menu Manager" );
+	$mr->addSubMenu ( "Merchant", "menuman", "owner", "" ,"fa fa-store");
+	$mr->addSubMenu ( "Category", "menuman", "category", "" ,"fa fa-list-alt");
+	$mr->addSubMenu ( "Modifier", "menuman", "modifier", "" ,"fa fa-utensils");
+	//$mr->addSubMenu ( "Modifier - 2 Depth ", "menuman", "modifier2", "" ,"fa fa-utensils");
+	$mr->addSubMenu ( "Item", "menuman", "item", "" ,"fa fa-list");
+	$mr->addSubMenu ( "Re-Check", "menuman", "recheck", "" ,"fa fa-check");
+	$mr->addSubMenu ( "Settings", "menuman", "settings", "" ,"fa fa-cogs");
+	$mr->addSubMenu ( "Master Status", "menuman", "m_status", "" ,"fa fa-flag");
+	$mr->addSubMenu ( "Pending Order", "menuman", "pending_order", "" ,"fa fa-book");
+	$mr->addSubMenu ( "Order Today", "menuman", "order", "" ,"fa fa-book");
+	$mr->addSubMenu ( "Order Progress", "menuman", "order_progress", "" ,"fa fa-tasks");
+	$mr->addSubMenu ( "Phone Order", "menuman", "phone_order", "" ,"fa fa-user");
+	$mr->addSubMenu ( "Pickup Location", "menuman", "pickup", "" ,"fa fa-map");
+	$mr->addSubMenu ( "Customer", "menuman", "customer", "" ,"fa fa-users");
+	$mr->addSubMenu ( "Desk", "menuman", "desk", "" ,"fa fa-qrcode");
+	$mr->addSubMenu ( "Employee", "menuman", "employee", "" ,"fa fa-user");
+	$mr->addSubMenu ( "Mill", "menuman", "milleage", "" ,"fa fa-sign");
+	$mr->addSubMenu ( "Device", "menuman", "owner_device", "" ,"fa fa-phone");
+	$mr->addSubMenu ( "On Board", "menuman", "onboard", "" ,"fa fa-terminal");
+	$mr->addSubMenu ( "Summary", "menuman", "summary", "" ,"fa fa-chart-bar");
+	$mr->addSubMenu ( "Printer's", "menuman", "printer", "" ,"fa fa-print");
+	$mr->addSubMenu ( "Front Panel Setting", "menuman", "f_setting", "" ,"fa fa-cogs");
+	$mr->addSubMenu ( "Android", "menuman", "apk", "" ,"fa fa-phone");
+	
+	$NAVIGATOR->addMenu ( $mr, "menuman" );

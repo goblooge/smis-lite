@@ -1,0 +1,88 @@
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("../font/SourceSansPro-Bold.woff2") format("woff2"),
+    url("../font/SourceSansPro-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background-color: #a386e0;
+  /* text-align: center; */
+  font-family: "Source Sans Pro";
+}
+
+/* h1,
+h2 {
+  background: #443266;
+} */
+
+.circle-big-number {
+  font-size: 60px;
+  line-height: 112px;
+  color: white;
+  width: 120px;
+  height: 120px;
+  border-radius: 1000px;
+  clear: both;
+  background: #443266;
+  margin: 0 auto;
+  text-align: center;
+  /* padding-left: 5px; */
+}
+table#receipt_print {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#receipt_print > thead > tr:nth-child(1) > td {
+  /* padding: 0px 100px; */
+  /* text-align: center; */
+}
+#receipt_print > thead > tr:nth-child(2) > td {
+  padding: unset;
+  text-align: center;
+}
+#receipt_print > thead > tr:nth-child(3) > td {
+  padding-top: unset;
+  text-align: center;
+}
+/* #receipt_print > thead{
+    margin-bottom: 30px;
+} */
+td.center-text {
+  text-align: center;
+  padding: 20px 0;
+}
+td.right-text {
+  text-align: right;
+}
+td.nowrap {
+  white-space: nowrap;
+}
+td.padding-none {
+  padding: unset;
+}
+
+.grey {
+  background: rgb(173, 173, 173);
+  width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 10px;
+  padding: 42px;
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+  .grey {
+    padding: 10px;
+  }
+  .h1tag {
+    font-size: 24px;
+  }
+  .h2tag {
+    font-size: 18px;
+  }
+}

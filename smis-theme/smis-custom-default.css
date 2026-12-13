@@ -1,0 +1,16 @@
+/**
+* 	This CSS Used to Override the dafault color value of system 
+*	@author Goblooge
+*   @since 17 Apr 2015	
+*/
+@import url("../smis-base/css/smis-default.css");	
+:root {
+  --main-color:#333333;
+  --strip-color:#3e444e;
+  --list-color:#303641;
+  --background-color:#252b33;
+  --nav-bg-color:#1c1d1d;
+  --nav-bg-hover:#363c47;
+  --sidebar-hover:#dddee0;
+  --sidebar-li-hover:#2d323d;
+}

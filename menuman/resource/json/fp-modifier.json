@@ -1,0 +1,17 @@
+{
+    "mod-list": [
+        {
+            "mod-detail-list": [
+                {
+                    "mod-detail-price": 1,
+                    "mod-id-parent": 1,
+                    "mod-detail-id": 1,
+                    "mod-detail-name": 1,
+                    "mod-detail-price-tag": 1
+                }
+            ],
+            "mod-name": 1,
+            "mod-id": 1,
+        }
+    ]
+}

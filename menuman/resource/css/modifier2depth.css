@@ -1,0 +1,29 @@
+table#table_modifier2depth{
+    width: 500px !important;
+}
+
+table#table_modifier2depth tr{
+    width: 500px !important;
+}
+
+table#table_modifier2depth tr td:nth-child(1){
+    width: 60px !important;
+}
+
+table#table_modifier2depth tr td:nth-child(2){
+    width: 100px !important;
+}
+
+table#table_modifier2depth tr td:nth-child(3){
+    width: 240px !important;
+}
+
+table#table_modifier2depth tr td:nth-child(4){
+    width: 200px !important;
+}
+
+
+#panel-loader{
+    border-right: solid 1px black;
+    padding-right: 10px;
+}

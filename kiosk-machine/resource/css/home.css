@@ -1,0 +1,19 @@
+#smis-menu{
+    display: none;
+}
+.brand{
+    display: none !important;
+}
+
+#float-menu{
+    display: none;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+#kpage{
+    max-width: 100%;
+    overflow-x: auto;
+}

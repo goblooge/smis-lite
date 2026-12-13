@@ -1,0 +1,178 @@
+#order_progress_list {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 10px;
+}
+
+.order-progress-board {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    min-width: max-content;
+    padding: 6px 8px 10px;
+}
+
+.order-progress-column {
+    width: 320px;
+    min-width: 320px;
+    max-width: 320px;
+    background: #f7f7f7;
+    border: 1px solid #e5e5e5;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100vh - 170px);
+}
+
+.order-progress-column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px 12px;
+    border-bottom: 1px solid #ececec;
+    background: #fff;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.order-progress-column-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #f86a0d;
+}
+
+.order-progress-column-count {
+    min-width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: #242529;
+    color: #f0d27a;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-progress-column-body {
+    padding: 12px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    min-height: 220px;
+}
+
+.order-progress-empty {
+    text-align: center;
+    padding: 26px 14px;
+    color: #888;
+    border: 2px dashed #ddd;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.order-progress-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    padding: 18px;
+    margin-bottom: 14px;
+}
+
+.order-progress-card:last-child {
+    margin-bottom: 0;
+}
+
+.order-progress-card-order {
+    font-size: 16px;
+    font-weight: 700;
+    color: #f86a0d;
+}
+
+.order-progress-card-customer {
+    margin-top: 6px;
+    font-size: 15px;
+    color: #444;
+}
+
+.order-progress-card-tags {
+    margin-top: 12px;
+}
+
+.order-progress-tag {
+    display: inline-block;
+    margin: 0 6px 6px 0;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: #f3f3f3;
+    color: #444;
+    font-size: 12px;
+}
+
+.order-progress-paid-paid {
+    background: #dff2df;
+    color: #2f6b2f;
+}
+
+.order-progress-paid-pending {
+    background: #fff0d6;
+    color: #8a5b00;
+}
+
+.order-progress-card-time {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+.order-progress-card-total {
+    margin-top: 10px;
+    font-size: 32px;
+    line-height: 1.1;
+    color: #ff5d33;
+    text-align: center;
+}
+
+.order-progress-status-form {
+    margin-top: 14px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.order-progress-status-form select {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.order-progress-status-form .btn {
+    white-space: nowrap;
+}
+
+.order-progress-card-actions {
+    margin-top: 14px;
+    text-align: center;
+}
+
+.order-progress-card-actions .btn {
+    min-width: 130px;
+}
+
+@media screen and (max-width: 900px) {
+    .order-progress-column {
+        width: 280px;
+        min-width: 280px;
+        max-width: 280px;
+        max-height: calc(100vh - 240px);
+    }
+
+    .order-progress-card {
+        padding: 14px;
+    }
+
+    .order-progress-card-total {
+        font-size: 28px;
+    }
+}

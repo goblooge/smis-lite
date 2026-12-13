@@ -1,0 +1,445 @@
+/* ==========================================================================
+   SMIS Database Table Explorer Stylesheet
+   Independent 2-Panel Layout with Multi-Criteria Column Search
+   ========================================================================== */
+
+/* Top Toolbar */
+.db-table-toolbar {
+    background: #ffffff;
+    border: 1px solid #dce8f2;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(16, 45, 74, 0.04);
+    padding: 10px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.db-toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 280px;
+}
+
+.db-table-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 380px;
+}
+
+.db-table-input-wrap i.table-input-icon {
+    position: absolute;
+    left: 10px;
+    color: #64748b;
+    font-size: 13px;
+    pointer-events: none;
+}
+
+.db-table-input {
+    width: 100%;
+    height: 34px;
+    padding: 6px 10px 6px 30px !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 6px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #0f172a !important;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.04) !important;
+    box-sizing: border-box !important;
+    transition: all 0.2s ease !important;
+}
+
+.db-table-input:focus {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+    outline: none !important;
+}
+
+.db-toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.db-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 7px 12px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    line-height: 1;
+    transition: all 0.18s ease;
+}
+
+.db-btn-primary {
+    background: #1d72b8;
+    border-color: #1a66a4;
+    color: #ffffff !important;
+}
+.db-btn-primary:hover {
+    background: #155d97;
+    color: #ffffff !important;
+}
+
+.db-btn-secondary {
+    background: #f1f5f9;
+    border-color: #cbd5e1;
+    color: #334155 !important;
+}
+.db-btn-secondary:hover {
+    background: #e2e8f0;
+    color: #0f172a !important;
+}
+
+.db-btn-outline {
+    background: #ffffff;
+    border-color: #cbd5e1;
+    color: #475569 !important;
+}
+.db-btn-outline:hover {
+    background: #f8fafc;
+    border-color: #94a3b8;
+    color: #1e293b !important;
+}
+
+/* Main 2-Panel Explorer */
+.db-table-explorer {
+    display: flex;
+    gap: 14px;
+    width: 100%;
+    height: calc(100vh - 200px);
+    min-height: 560px;
+    max-height: calc(100vh - 200px);
+    box-sizing: border-box;
+    overflow: hidden !important;
+}
+
+/* Generic Panel Styling */
+.db-panel {
+    background: #ffffff;
+    border: 1px solid #dce8f2;
+    border-radius: 8px;
+    box-shadow: 0 4px 18px rgba(16, 45, 74, 0.05);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden !important;
+    box-sizing: border-box;
+}
+
+.db-panel-header {
+    flex-shrink: 0;
+    padding: 10px 14px;
+    background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
+    border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.db-panel-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #102d4a;
+}
+
+.db-panel-title i {
+    color: #2476b6;
+    font-size: 14px;
+}
+
+.db-panel-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Left Filter Panel */
+.db-filter-panel {
+    flex: 0 0 350px;
+    min-width: 320px;
+    max-width: 400px;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.db-filter-panel.is-hidden {
+    display: none !important;
+}
+
+.db-filter-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    padding: 12px;
+    background: #fafcfe;
+}
+
+/* Custom Scrollbar for independent panels */
+.db-filter-body::-webkit-scrollbar,
+.db-table-body::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+.db-filter-body::-webkit-scrollbar-track,
+.db-table-body::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+.db-filter-body::-webkit-scrollbar-thumb,
+.db-table-body::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+.db-filter-body::-webkit-scrollbar-thumb:hover,
+.db-table-body::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Filter Item Card */
+.db-filter-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    transition: all 0.15s ease;
+}
+
+.db-filter-item:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.db-filter-item.filter-active {
+    border-color: #3b82f6;
+    background: #f0f7ff;
+    box-shadow: 0 0 0 1px #3b82f6;
+}
+
+.db-filter-item-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.db-filter-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #1e3a5f;
+    margin: 0;
+    cursor: default;
+}
+
+.db-filter-label code {
+    background: transparent;
+    border: none;
+    padding: 0;
+    color: #0f2d4a;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.db-type-badge {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 10px;
+    font-weight: 600;
+    background: #e2e8f0;
+    color: #475569;
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
+.db-filter-controls {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.db-filter-select {
+    flex: 0 0 115px;
+    height: 30px !important;
+    padding: 2px 6px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    color: #334155 !important;
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 4px !important;
+    outline: none !important;
+    cursor: pointer !important;
+    box-sizing: border-box !important;
+}
+
+.db-filter-select:focus {
+    border-color: #2563eb !important;
+}
+
+.db-filter-input-wrap {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.db-filter-input {
+    width: 100% !important;
+    height: 30px !important;
+    padding: 3px 20px 3px 8px !important;
+    font-size: 12px !important;
+    color: #0f172a !important;
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 4px !important;
+    box-sizing: border-box !important;
+    transition: all 0.15s ease !important;
+}
+
+.db-filter-input:focus {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15) !important;
+    outline: none !important;
+}
+
+.db-filter-input:disabled {
+    background-color: #f1f5f9 !important;
+    color: #94a3b8 !important;
+    cursor: not-allowed !important;
+    border-color: #e2e8f0 !important;
+}
+
+.btn-clear-val {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1;
+    padding: 0 3px;
+    cursor: pointer;
+    display: none;
+}
+.btn-clear-val:hover {
+    color: #ef4444;
+}
+
+.db-filter-footer {
+    flex-shrink: 0;
+    padding: 10px 12px;
+    background: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    gap: 8px;
+}
+
+/* Right Table Panel */
+.db-table-panel {
+    flex: 1 1 auto;
+    min-width: 0 !important; /* CRITICAL FOR FLEX HORIZONTAL SCROLL */
+}
+
+.db-table-name {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+    background: #f1f5f9;
+    padding: 2px 8px;
+    border-radius: 4px;
+    border: 1px solid #e2e8f0;
+}
+
+.db-table-body {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto !important;
+    overflow-x: auto !important;
+    padding: 14px 16px;
+    background: #ffffff;
+}
+
+/* Sticky Header on Data Table */
+.db-table-body table {
+    width: 100% !important;
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+}
+
+.db-table-body table thead th {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 4 !important;
+    background: #f8fafc !important;
+    border-bottom: 2px solid #cbd5e1 !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.03) !important;
+    padding: 8px 10px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    color: #1e3a5f !important;
+    white-space: nowrap !important;
+}
+
+.db-table-body table tbody td {
+    padding: 8px 10px !important;
+    font-size: 12px !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    vertical-align: middle !important;
+}
+
+.db-table-body table tbody tr:hover td {
+    background-color: #f8fafc !important;
+}
+
+/* Pagination inside Table Panel */
+.db-table-body .pagination {
+    margin: 12px 0 0 0 !important;
+}
+
+/* Filter Summary Pill */
+.filter-active-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 9px;
+    padding: 0 5px;
+    margin-left: 4px;
+}
+
+/* Ensure datetimepicker dropdown appears cleanly on top of modals and panels */
+.datetimepicker {
+    z-index: 11510 !important;
+}
+.db-filter-input.mydate,
+.db-filter-input.mydatetime {
+    cursor: pointer;
+    background-color: #ffffff !important;
+}
+

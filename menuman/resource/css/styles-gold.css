@@ -1,0 +1,264 @@
+@import url("./styles.css");
+
+:root {
+    --main-color: #f1e7c7;
+    --strip-color: #efc84a;
+    --list-color: #c89a34;
+    --background-color: #120b08;
+    --nav-bg-color: #24140e;
+    --nav-bg-hover: #5f3b22;
+    --sidebar-hover: #e1b53b !important;
+    --sidebar-li-hover: #6e4528;
+    --color-hover: #f8db72 !important;
+    --bg-hover: rgba(229, 191, 60, 0.16);
+}
+
+.navbar-inverse .brand,
+.navbar-inverse .nav > li > a {
+    color: var(--main-color) !important;
+}
+
+#user_identity > div > img {
+    border-color: var(--strip-color) !important;
+    background: linear-gradient(145deg, #2a160d, #120a07);
+    box-shadow: 0 0 18px rgba(229, 191, 60, 0.18);
+}
+
+#user_identity div.user-name {
+    color: #f6da7f;
+}
+
+#sidebar > ul.side-nav > li > a font,
+#sidebar > ul.side-nav > li > ul > li > a,
+#sidebar > ul.side-nav > li > ul > li > a i,
+.table-striped tbody > tr > td,
+.table-striped tbody > tr > th,
+.table-striped thead > tr > td,
+.table-striped thead > tr > th,
+.table-striped tfoot > tr > td,
+.table-striped tfoot > tr > th,
+.table th,
+.table td,
+.checkbox_text,
+.popover-content,
+.paymark,
+div#navigator .dropdown-menu > li > a,
+.usermenu div a {
+    color: #f1e7c7 !important;
+}
+
+.update_button {
+    background: linear-gradient(135deg, #8e651f, #efc84a 52%, #b98528);
+    color: #1b120d;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35), 0 0 18px rgba(239, 200, 74, 0.25);
+}
+
+.update_button:hover,
+.update_button:active {
+    background: linear-gradient(135deg, #7a5519, #d9b13c 52%, #a77520);
+    color: #120b08;
+}
+
+.plugintable,
+.modal,
+.modal-footer,
+.modal-header,
+#smis-login .modal-footer,
+#smis-login .modal-header,
+#smis-login,
+#smis-login .modal-body,
+#smis-login .modal-body-form,
+.menu-item .dropdown-menu,
+#navigator .navbar .navbar-inner,
+.smis #smis_window_wrapper,
+#sidebar,
+.i_container > .smis_sidebar,
+body,
+#body,
+body #ring-body {
+    background: #120b08 !important;
+    color: #f1e7c7 !important;
+}
+
+.smis #navigator {
+    background: linear-gradient(90deg, #090604, #20110b 40%, #100907) !important;
+}
+
+#navigator .navbar .navbar-inner {
+    border-bottom: 1px solid rgba(239, 200, 74, 0.28);
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.45);
+}
+
+.nav > li > a:hover,
+.nav > li > a:focus,
+.navbar-inverse .nav li.dropdown.open > .dropdown-toggle,
+.navbar-inverse .nav li.dropdown.active > .dropdown-toggle,
+.navbar-inverse .nav li.dropdown.open.active > .dropdown-toggle,
+.item_pagination a:hover,
+#sidebar > ul.side-nav > li > a.collapsed:hover,
+#sidebar > ul.side-nav > li > ul > li:hover,
+#navigator > div > div > div > ul > li > a:hover,
+.brand:hover {
+    background-color: rgba(239, 200, 74, 0.18) !important;
+    color: #f8db72 !important;
+}
+
+.tabs-potrait .nav-tabs > .active > a,
+.tabs-potrait .nav-tabs > .active > a:hover,
+.tabs-potrait .nav-tabs > .active > a:focus {
+    border-bottom-color: #efc84a !important;
+    background-color: rgba(239, 200, 74, 0.14) !important;
+    color: #f6da7f !important;
+}
+
+.tabs-right .nav-tabs > .active > a,
+.tabs-right .nav-tabs > .active > a:hover,
+.tabs-right .nav-tabs > .active > a:focus,
+.tabs-left .nav-tabs > .active > a,
+.tabs-left .nav-tabs > .active > a:hover,
+.tabs-left .nav-tabs > .active > a:focus {
+    border-left-color: #efc84a !important;
+    border-right-color: #efc84a !important;
+}
+
+#sidebar > ul.side-nav > li > a {
+    color: #f6da7f !important;
+    background: linear-gradient(135deg, rgba(239, 200, 74, 0.16), rgba(122, 85, 25, 0.18)) !important;
+}
+
+#sidebar > ul.side-nav > li > ul {
+    background: linear-gradient(180deg, #2a170f, #1a100b) !important;
+}
+
+#sidebar > ul.side-nav > li > a.collapsed {
+    background-color: #1a100b !important;
+}
+
+#smis_notification {
+    background: linear-gradient(90deg, #6e4528, #c89a34) !important;
+    color: #120b08 !important;
+}
+
+table.table-condensed tbody tr:hover,
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+    background-color: rgba(239, 200, 74, 0.14) !important;
+    background-image: none !important;
+}
+
+.dropdown-menu,
+.i_container > .smis_sidebar.menu-hide #sidebar > ul.side-nav > li > ul,
+.usermenu {
+    background: #160d09 !important;
+}
+
+.slider-handle,
+.label-success,
+.badge-success,
+.item_pagination a {
+    background: linear-gradient(135deg, #8e651f, #efc84a 55%, #b98528) !important;
+    color: #120b08 !important;
+}
+
+.well,
+.loading,
+.table-condensed tr:nth-child(2n) td,
+.table-condensed tr:nth-child(odd) td {
+    background: transparent !important;
+}
+
+.fcontainer_label {
+    margin-top: 30px;
+    border-top: 1px solid #6e4528;
+    border-bottom: 1px solid #efc84a;
+    background: linear-gradient(180deg, rgba(46, 28, 17, 0.92), rgba(22, 13, 9, 0.98));
+    color: #f1e7c7;
+}
+
+caption {
+    border-bottom: 1px solid #6e4528;
+    color: #f6da7f;
+}
+
+#cover {
+    background: no-repeat scroll center center rgba(9, 6, 4, 0.92) !important;
+}
+
+.lds-dual-ring::after {
+    border-color: #efc84a transparent #efc84a transparent !important;
+}
+
+input[type=text],
+input[type=tel],
+input[type=password],
+select,
+textarea,
+#user_identity #search_menu_box {
+    border-bottom: 1px solid #efc84a !important;
+    background-color: rgba(26, 16, 11, 0.92) !important;
+    color: #f1e7c7 !important;
+}
+
+input[type=text]:focus,
+input[type=tel]:focus,
+input[type=password]:focus,
+select:focus,
+textarea:focus {
+    border-bottom: 2px solid #f6da7f;
+    box-shadow: 0 8px 24px rgba(239, 200, 74, 0.12) !important;
+}
+
+input[type=text]::placeholder,
+input[type=tel]::placeholder,
+input[type=password]::placeholder,
+textarea::placeholder {
+    color: rgba(241, 231, 199, 0.66) !important;
+}
+
+option {
+    background: #1a100b;
+    color: #f1e7c7;
+}
+
+option:hover {
+    background: #c89a34;
+    color: #120b08;
+}
+
+.alert-info {
+    color: #f6da7f !important;
+    background-color: #24140e !important;
+    border-color: #6e4528 !important;
+}
+
+.alert-info h4 {
+    color: #f6da7f;
+}
+
+.navbar-inverse .nav li.dropdown > .dropdown-toggle .caret {
+    border-bottom-color: #efc84a !important;
+    border-top-color: #efc84a !important;
+}
+
+.smis_sidebar {
+    border-left: 1px solid rgba(239, 200, 74, 0.18) !important;
+    border-right: 1px solid rgba(239, 200, 74, 0.18) !important;
+}
+
+.i_container > .smis_sidebar.menu-hide #sidebar > ul.side-nav > li {
+    border-bottom: 1px solid rgba(239, 200, 74, 0.12);
+}
+
+.usermenu div {
+    border-bottom: 1px solid rgba(239, 200, 74, 0.12);
+}
+
+.input-append .fa-plus::before,
+.fa-check,
+#password strong {
+    color: #efc84a;
+}
+
+.fa-times {
+    color: #b98528;
+}

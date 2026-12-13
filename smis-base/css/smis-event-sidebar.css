@@ -1,0 +1,334 @@
+/**
+ * smis-event-sidebar.css
+ * Right Collapsible Sidebar for Confirmation Events in SMIS Message Broker
+ *
+ * @author Nurul Huda <goblooge@gmail.com>
+ * @license LGPL v2
+ */
+
+/* Container */
+#smis-event-sidebar-container {
+    font-family: inherit;
+}
+
+/* Hide Event Confirmation Sidebar & Trigger completely on Frontpage and Login pages */
+#frontpage ~ #smis-event-sidebar-container,
+.frontpage ~ #smis-event-sidebar-container,
+body:has(#frontpage) #smis-event-sidebar-container,
+body:has(.frontpage) #smis-event-sidebar-container,
+body:has(#fp-orders) #smis-event-sidebar-container,
+body:has(.fcontainer) #smis-event-sidebar-container,
+body:has(#login_username) #smis-event-sidebar-container,
+body:has(#smis_login) #smis-event-sidebar-container,
+#frontpage #smis-event-sidebar-container,
+.frontpage #smis-event-sidebar-container {
+    display: none !important;
+}
+
+/* Floating Trigger Tab on Right Edge */
+.smis-event-sidebar-trigger {
+    position: fixed;
+    right: 0;
+    top: 55px;
+    z-index: 1045;
+    background: var(--background-color, #1e6ead);
+    color: #ffffff;
+    padding: 10px 14px;
+    border-radius: 8px 0 0 8px;
+    box-shadow: -3px 3px 12px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.25s ease-in-out;
+    user-select: none;
+}
+
+.smis-event-sidebar-trigger:hover {
+    filter: brightness(0.9);
+    padding-left: 18px;
+    box-shadow: -4px 4px 16px rgba(0, 0, 0, 0.35);
+}
+
+.smis-event-sidebar-trigger .smis-event-trigger-icon {
+    font-size: 16px;
+    color: #f1f5f9;
+}
+
+.smis-event-sidebar-trigger.has-events .smis-event-trigger-icon {
+    color: #f59e0b;
+    animation: smisBellShake 2s infinite ease-in-out;
+}
+
+/* Red Badge on Trigger Tab */
+.smis-event-badge {
+    background: #ef4444;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 10px;
+    line-height: 1.2;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+    animation: smisBadgePulse 1.8s infinite;
+}
+
+/* Collapsible Right Sidebar Panel */
+.smis-event-sidebar {
+    position: fixed;
+    right: 0;
+    top: 40px;
+    bottom: 0;
+    width: 350px;
+    max-width: 90vw;
+    background: #f8fafc;
+    z-index: 1046;
+    box-shadow: -5px 0 25px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    border-left: 1px solid #e2e8f0;
+}
+
+.smis-event-sidebar.closed {
+    transform: translateX(100%);
+    pointer-events: none;
+}
+
+.smis-event-sidebar.open {
+    transform: translateX(0);
+    pointer-events: auto;
+}
+
+/* Sidebar Header */
+.smis-event-sidebar-header {
+    background: var(--background-color, #1e6ead);
+    color: #ffffff;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.smis-event-sidebar-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.smis-event-sidebar-title i {
+    color: #f59e0b;
+}
+
+.smis-event-header-count {
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 10px;
+}
+
+.smis-event-sidebar-close {
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: #cbd5e1;
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.smis-event-sidebar-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}
+
+/* Sidebar Body */
+.smis-event-sidebar-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+}
+
+/* Empty State */
+.smis-event-empty-state {
+    padding: 40px 16px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.smis-event-empty-state i {
+    font-size: 42px;
+    margin-bottom: 12px;
+    color: #cbd5e1;
+}
+
+.smis-event-empty-state p {
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Event List & Cards */
+.smis-event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.smis-event-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 12px 14px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+    position: relative;
+    border-left-width: 4px !important;
+}
+
+.smis-event-card:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 4px 8px -1px rgba(0, 0, 0, 0.1);
+    transform: translateY(-1px);
+}
+
+/* Mode-specific Border Accent */
+.smis-event-card.mode-1 {
+    border-left-color: #ef4444 !important; /* Single Urgent */
+}
+
+.smis-event-card.mode-2 {
+    border-left-color: #f59e0b !important; /* Multi Urgent */
+}
+
+.smis-event-card.mode-3,
+.smis-event-card.mode-4 {
+    border-left-color: #3b82f6 !important; /* Prompt */
+}
+
+/* Active / Currently Opened State */
+.smis-event-card.is-active {
+    background: #f0fdf4 !important;
+    border-color: #86efac !important;
+    border-left-color: #22c55e !important;
+    box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.25) !important;
+}
+
+/* Card Header */
+.smis-event-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+    font-size: 11px;
+}
+
+.smis-event-card-module {
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.smis-event-card-time {
+    color: #94a3b8;
+    font-size: 10px;
+}
+
+/* Card Title */
+.smis-event-card-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 4px;
+    line-height: 1.35;
+}
+
+/* Card Message Snippet */
+.smis-event-card-message {
+    font-size: 12px;
+    color: #475569;
+    margin-bottom: 10px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+/* Card Footer & Action Button */
+.smis-event-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 6px;
+    border-top: 1px dashed #f1f5f9;
+}
+
+.smis-event-card-mode-badge {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.smis-event-btn-action {
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+/* Sidebar Footer */
+.smis-event-sidebar-footer {
+    padding: 10px 14px;
+    background: #f1f5f9;
+    border-top: 1px solid #e2e8f0;
+    font-size: 11px;
+    color: #64748b;
+    text-align: center;
+}
+
+/* Animations */
+@keyframes smisBadgePulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes smisBellShake {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    10%, 30% {
+        transform: rotate(-12deg);
+    }
+    20%, 40% {
+        transform: rotate(12deg);
+    }
+    50% {
+        transform: rotate(0deg);
+    }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 767px) {
+    .smis-event-sidebar {
+        width: 100%;
+        max-width: 100vw;
+        top: 0;
+    }
+    .smis-event-sidebar-trigger {
+        top: 70px;
+    }
+}
+

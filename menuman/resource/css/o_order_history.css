@@ -1,0 +1,136 @@
+#beep_container{
+    display: none;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgb(201, 201, 201);
+    cursor: pointer;
+}
+
+
+#total_beep{
+    position: fixed;
+    top: 35%;
+    bottom: 10%;
+    left: 20%;
+    right: 20%;
+    text-align: center;
+    color: black;
+    font-size: 200px;
+    line-height: 100%;
+    padding-top: 100px;
+}
+
+#detail-loader{
+    padding-left: 10px;
+    /* border-left: solid 1px black; */
+}
+
+#o_order_history_list tr:hover td{
+    background-color: rgb(190, 190, 190) !important;
+    cursor: pointer;
+}
+
+#o_order_history_list tr{
+    margin-top:10px;
+    margin-bottom: 10px;
+}
+
+#o_order_history_list tr td{
+    padding: 5px;
+}
+
+#o_order_history_list tr.picked-list td:first-child{
+    background-color: rgb(98, 166, 255) !important;
+    color: white;
+}
+
+#o_order_history_list tr.picked-list td:nth-child(2){
+    background-color: rgb(166, 204, 255) !important;
+    color: #222;
+}
+
+#o_order_history_list tr:last-child:hover td{
+    background-color: none !important;
+    cursor: pointer;
+}
+
+.blink {
+    animation: blinker 1s linear infinite;
+}
+
+#o_order_history_list .blink td{
+    background-color: #ff5d34 !important;
+    color: white;
+}
+
+@keyframes blinker {  
+    50% { opacity: 0;  }
+}
+
+.fright{
+    float: right;
+}
+
+#o_order_history_list tr td{
+    /* border-bottom: solid 1px white; */
+    border-radius: 0 !important;
+}
+
+.btitle{float:left; width: 33%; text-align: left;}
+.bmoney{float:left; width: 33%; text-align: center;}
+.btotal{float:left; width: 33%; text-align: center;}
+
+.ntp{border-top: none !important;}
+.nbt{border-bottom: none !important;}
+
+.bluebox{
+    border: solid 1px rgba(50, 130, 235, 0.575);
+    width: 50px;
+    text-align: center;
+}
+
+.tright{
+    text-align: right !important;
+}
+
+#print_table_o_order_history{
+    position: relative;
+    top: 25px;
+    bottom: 100px;
+    height: 75%;
+    overflow-y: scroll;
+}
+
+#print_table_o_order_history::-webkit-scrollbar{
+    display: none;
+}
+
+#bottom-table{
+    width: 100%;
+    border-top: solid 1px rgb(190, 190, 190);
+}
+
+#bottom-table tr td{
+    padding-top: 3px;
+    padding-left: 3px;
+}
+
+#panel-loader{
+    border-right: solid 1px rgb(190, 190, 190);
+}
+
+.smis #smis_window_wrapper{
+    padding-left: 0px !important;
+}
+#smis_container{
+    padding-left: 0px !important;
+}
+
+#no-order{
+    position: relative;
+    top: 50%;
+    text-align: center;
+}

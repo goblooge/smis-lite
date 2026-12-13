@@ -1,0 +1,33 @@
+/*PRINTING AREA*/
+#printing_area{display:none; background:white;}
+.pagebreak	{ display: none; }
+@media print{ 
+	@page{
+		margin:0 !important;
+	}
+	#body,body, #printing_area{background:#FFFFFF !important;}
+	#printing_area{display:block !important;}
+	#non_printing_area, #log_area, .noprint, .btn{display:none !important;}	
+	.modal{ border:none; }
+	.well{ border:none; }	
+	.smis-print-table{border-spacing: 0px; border-collapse: separate; }
+	.pagebreak	{ display: block; page-break-before: always;   }
+	#loadinglogo  {display:none !important;}
+	.cutline{border-top:dashed 1px #000 !important; margin-top:10px; margin-bottom:10px; }
+	.t_left {text-align: left !important;}
+	.t_right {text-align: right !important;}
+	.t_center {text-align: center !important;}
+	.t_bold {font-weight: 800 !important;}
+	.t_thin {font-weight: 100 !important;}
+	.t_underlined {text-decoration: underline !important;}
+	.t_italic {font-style: italic !important;}
+	.b_left {border-left:1px solid black !important; }
+	.b_right {border-right:1px solid black !important; }
+	.b_top {border-top:1px solid black !important; }
+	.b_bottom {border-bottom:1px solid black !important; }
+	.b_none {border:none !important; }
+	.smis-print-table td{padding:5px;}
+	.border td{border:solid 1px #000;}
+	
+}
+

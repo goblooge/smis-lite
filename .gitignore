@@ -1,0 +1,8 @@
+.DS_Store
+smis-config.php
+smis-libs-out/
+smis-temp/*
+!smis-temp/.gitkeep
+smis-upload/*
+!smis-upload/.gitkeep
+*.log

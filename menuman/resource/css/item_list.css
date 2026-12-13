@@ -1,0 +1,38 @@
+#item_list_list tr:hover td{
+    background-color: rgb(190, 190, 190) !important;
+    cursor: pointer;
+}
+
+#variant_list tr:hover td{
+    background-color: rgb(190, 190, 190) !important;
+    cursor: pointer;
+}
+
+#variant-loader,#price-modifier-loader{
+    border-left: solid 1px gray;
+    padding-left: 10px;
+}
+
+
+table#table_variant{
+    width: 475px !important;
+    margin:0 auto;
+}
+
+table#table_variant tbody tr{
+    width: 475px  !important;
+}
+
+table#table_variant tbody tr td:nth-child(1){
+    width: 55px !important;
+}
+table#table_variant tbody tr td:nth-child(2){
+    width: 200px !important;
+}
+table#table_variant tbody tr td:nth-child(3){
+    width: 70px !important;
+}
+table#table_variant tbody tr td:nth-child(4){
+    width: 150px !important;
+}
+

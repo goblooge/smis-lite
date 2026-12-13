@@ -1,0 +1,187 @@
+#fp-payment{
+    position: absolute;
+    top:0;
+    left:0;
+    bottom:0;
+    background:rgba(0,0,0,0.2);
+    right:0;
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+#fp-payment-container{
+    /* position: absolute; */
+    /* top:0; */
+    /* left:0; */
+    /* bottom:0; */
+    /* background:white; */
+    /* right:0; */
+    /* padding:30px; */
+}
+
+.payment-title{
+    text-align: center;
+    background: #ec04001f;
+    border-radius: 20px;
+    padding: 10px;
+    display:block;
+    height:60px;
+}
+
+.payment-title h1{
+    width:33%;
+    float:left;
+}
+
+.payment-footer{
+    text-align: center;
+    background: #ec04001f;
+    border-radius: 20px;
+    padding: 10px;
+    display:block;
+    height:60px;
+    text-align:center;
+}
+
+.money-put h1{
+    text-align: center;
+    font-size: 70px;
+    line-height: 100px;
+}
+
+
+.p_online_pad{
+    margin-top:20px;
+}
+
+.p_online_pad .ipt{
+    width:100%;
+    font-size:30px;
+    line-height:50px;
+    clear:both;
+}
+
+.p_online_pad .ipt .ipt_name:nth-child(1){
+    width:30%;
+    float:left;
+    line-height: 50px;
+}
+
+.p_online_pad .ipt .ipt_name:nth-child(2){
+    width:70%;
+    float:left;
+    line-height: 50px;
+}
+
+.p_online_pad .cc{
+    width: 70%;
+    line-height: 50px;
+    font-size:30px !important;
+    height: 50px;
+    min-width: 70%;
+}
+
+.payment-button-container{
+    height: 100px;
+}
+
+/* MANUAL PAYMENT */
+.money-pay-container{
+    padding-top: 10px;
+    width: 780px;
+    margin:0 auto;
+    display: block;
+    height: 148px;
+    clear: both;
+}
+
+.money-pay{
+    font-size: 40px;
+    padding: 25px;
+    background: white;
+    border-radius: 20px;
+    float: left;
+    margin: 20px;
+    border: solid 2px black;
+    width: 150px;
+    text-align: center;
+}
+
+
+.money-pay:hover{
+    background: var(--main);
+    border:solid 2px white;
+    color:white !important;
+}
+
+.manual-change{
+    font-size: 60px;
+    width:1070px;
+    clear:both;
+    margin: 150 auto;
+    text-align:left;
+    display: block;
+}
+
+#save_manual{
+    position: absolute;
+    bottom: 60;
+    right: 60;
+    font-size: 50px;    
+    line-height: 60px;
+    padding: 10px;
+    border-radius: 20px;
+    background: white;
+    border:solid 1px black;
+}
+
+#save_manual:hover{
+    background: var(--main);
+    border:solid 1px white;
+    color:white !important;
+}
+
+#clear_manual{
+    position: absolute;
+    bottom: 60;
+    right: 290;
+    font-size: 50px;    
+    line-height: 60px;
+    padding: 10px;
+    border-radius: 20px;
+    background: white;
+    border:solid 1px black;
+}
+
+#clear_manual:hover{
+    background: var(--main);
+    border:solid 1px white;
+    color:white !important;
+}
+.deposit_title{
+    line-height:50px;
+    font-size:20px;
+    width:40%;
+    text-align: right;
+    margin-right:1%;
+    float:left;
+}
+
+.deposit_input{
+    width:50%;
+    text-align: left;
+    margin-left:1%;
+    float:left;
+}
+
+.deposit_input input{
+    width:90%;
+    font-size:40px;
+    padding:20px;
+}
+
+.deposit_pad{
+    padding-top:40px;
+}

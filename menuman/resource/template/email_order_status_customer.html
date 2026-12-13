@@ -1,0 +1,15 @@
+<style>
+    body { font-family: Arial, Helvetica, sans-serif; color: #222; background: #ffffff; }
+    .email-container { max-width: 600px; margin: 0 auto; padding: 24px; }
+    .status { display: inline-block; background: #f0d27a; color: #222; padding: 8px 12px; border-radius: 999px; font-weight: bold; }
+</style>
+<div class="email-container">
+    <h2>Hello {{customer_name}},</h2>
+    <p>Your order <strong>#{{order_number}}</strong> has been updated.</p>
+    <p>Current status: <span class="status">{{status_name}}</span></p>
+    <p>Order time: {{order_time}}</p>
+    <p>Service: {{service}}</p>
+    <p>Total: {{total}}</p>
+    <p>Payment: {{paywith}}</p>
+    <p>Thank you for ordering with us.</p>
+</div>

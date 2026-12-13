@@ -1,0 +1,40 @@
+
+@media screen and  (min-width: 600px) {
+    table#table_modifier{
+        width: 1000px !important;
+    }
+    
+    table#table_modifier tr{
+        width: 1000px !important;
+    }
+    
+    table#table_modifier tr td{
+        width: 250px !important;
+    }
+    
+    table#table_modifier #modifier_kriteria{
+        max-width: 150px !important;
+    }
+}
+
+@media screen and  (max-width: 600px) {
+
+    
+    #modifier_list .transparent, #modifier_list .transparent td{
+        background: #fff !important;
+        border-top : none !important;
+    }
+
+    .transparent div:first-child .mini-content,  .mini-content{
+        padding-top: 20px !important;
+        border-top: solid 1px #ddd !important;
+    }
+
+    #modifier_add{
+        position:absolute;
+        top:-50px;
+        right:0px;
+    }
+    
+}
+

@@ -1,0 +1,67 @@
+
+@media screen and  (min-width: 600px) {
+    table#table_printer{
+        width: 1000px !important;
+    }
+    
+    table#table_printer tr{
+        width: 1000px !important;
+    }
+    
+    table#table_printer tr td{
+        width: 250px !important;
+    }
+    
+    table#table_printer #printer_kriteria{
+        max-width: 150px !important;
+    }
+    
+}
+
+
+@media screen and  (max-width: 600px) {
+    #printer_list{
+        border-top: none !important;
+    }
+    
+    #printer_list > tr.transparent > td > div{
+        width: 50%;
+        float:left;
+    }
+    
+    #printer_list .transparent, #printer_list .transparent td{
+        background: #fff !important;
+        border-top : none !important;
+    }
+    
+    .panel-ctx-value{
+        text-align: center;
+    }
+    
+    .transparent div:first-child .mini-content,  .mini-content{
+        padding-top: 20px !important;
+        border-top: none !important;
+    }
+
+    .mini-content{
+        background:aliceblue;
+        margin-left:5px;
+        margin-bottom:5px;
+         font-weight:800;
+    }
+
+    .mini-content:hover{
+        background:rgb(172, 216, 255);
+        margin-left:5px;
+        margin-bottom:5px;
+       
+    }
+
+    #printer_add{
+        position:absolute;
+        top:-50px;
+        right:0px;
+    }
+    
+}
+

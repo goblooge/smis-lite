@@ -1,0 +1,29 @@
+table#table_modifier2depth_detail_detail{
+    width: 800px !important;
+    margin: 0 auto;
+}
+
+table#table_modifier2depth_detail_detail tr{
+    width: 800px !important;
+}
+
+table#table_modifier2depth_detail_detail tr td:nth-child(1){
+    width: 50px !important;
+}
+
+table#table_modifier2depth_detail_detail tr td:nth-child(2){
+    width: 250px !important;
+}
+
+table#table_modifier2depth_detail_detail tr td:nth-child(3){
+    width: 300px !important;
+}
+
+table#table_modifier2depth_detail_detail tr td:nth-child(4){
+    width: 200px !important;
+}
+
+#panel-loader{
+    border-right: solid 1px black;
+    padding-right: 10px;
+}

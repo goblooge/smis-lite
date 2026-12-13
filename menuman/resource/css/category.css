@@ -1,0 +1,67 @@
+
+@media screen and  (min-width: 600px) {
+    table#table_category{
+        width: 1000px !important;
+    }
+    
+    table#table_category tr{
+        width: 1000px !important;
+    }
+    
+    table#table_category tr td{
+        width: 250px !important;
+    }
+    
+    table#table_category #category_kriteria{
+        max-width: 150px !important;
+    }
+    
+}
+
+
+@media screen and  (max-width: 600px) {
+    #category_list{
+        border-top: none !important;
+    }
+    
+    #category_list > tr.transparent > td > div{
+        width: 50%;
+        float:left;
+    }
+    
+    #category_list .transparent, #category_list .transparent td{
+        background: #fff !important;
+        border-top : none !important;
+    }
+    
+    .panel-ctx-value{
+        text-align: center;
+    }
+    
+    .transparent div:first-child .mini-content,  .mini-content{
+        padding-top: 20px !important;
+        border-top: none !important;
+    }
+
+    .mini-content{
+        background:aliceblue;
+        margin-left:5px;
+        margin-bottom:5px;
+         font-weight:800;
+    }
+
+    .mini-content:hover{
+        background:rgb(172, 216, 255);
+        margin-left:5px;
+        margin-bottom:5px;
+       
+    }
+
+    #category_add{
+        position:absolute;
+        top:-50px;
+        right:0px;
+    }
+    
+}
+
